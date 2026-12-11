@@ -1,0 +1,163 @@
+{
+  "entities": {
+    "Court": {
+      "title": "Court",
+      "description": "Futsal court master record with surface specification, lighting, dimensions, and hourly rates.",
+      "type": "object",
+      "properties": {
+        "code": { "type": "string", "minLength": 2, "maxLength": 20, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "floorCategory": { "type": "string", "enum": ["vinyl", "rumput", "interlock"] },
+        "floorLabel": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "dimensions": { "type": "string", "minLength": 3, "maxLength": 30 },
+        "lightingSpec": { "type": "string", "minLength": 2, "maxLength": 40 },
+        "conditionLabel": { "type": "string", "minLength": 2, "maxLength": 40 },
+        "regularRate": { "type": "number" },
+        "peakRate": { "type": "number" },
+        "weekendSurcharge": { "type": "number" },
+        "status": { "type": "string", "enum": ["active", "maintenance"] },
+        "maintenanceNote": { "type": "string", "maxLength": 160 },
+        "maintenanceEta": { "type": "string", "maxLength": 80 },
+        "rating": { "type": "number" },
+        "reviewCount": { "type": "number" },
+        "facilities": { "type": "array" },
+        "imageUrl": { "type": "string", "maxLength": 300 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["code", "name", "floorCategory", "floorLabel", "dimensions", "lightingSpec", "conditionLabel", "regularRate", "peakRate", "weekendSurcharge", "status", "rating", "reviewCount", "facilities", "imageUrl", "createdAt", "updatedAt"]
+    },
+    "PricingRule": {
+      "title": "PricingRule",
+      "description": "Dynamic pricing tier rule for operational time windows.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "timeRange": { "type": "string", "minLength": 3, "maxLength": 60 },
+        "ruleLabel": { "type": "string", "minLength": 2, "maxLength": 60 },
+        "baselineRate": { "type": "number" },
+        "statusLabel": { "type": "string", "minLength": 2, "maxLength": 40 },
+        "tierType": { "type": "string", "enum": ["happy_hour", "regular", "peak", "weekend"] },
+        "isActive": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "timeRange", "ruleLabel", "baselineRate", "statusLabel", "tierType", "isActive", "createdAt", "updatedAt"]
+    },
+    "RentalAddon": {
+      "title": "RentalAddon",
+      "description": "Optional matchday rental equipment or service item.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "subtitle": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "badgeLabel": { "type": "string", "minLength": 2, "maxLength": 40 },
+        "price": { "type": "number" },
+        "unitLabel": { "type": "string", "minLength": 2, "maxLength": 30 },
+        "footerLabel": { "type": "string", "minLength": 2, "maxLength": 60 },
+        "iconName": { "type": "string", "minLength": 2, "maxLength": 40 },
+        "isAvailable": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "subtitle", "badgeLabel", "price", "unitLabel", "footerLabel", "iconName", "isAvailable", "createdAt", "updatedAt"]
+    },
+    "BookingSettings": {
+      "title": "BookingSettings",
+      "description": "Global arena deposit, hold timer, and reschedule policy settings.",
+      "type": "object",
+      "properties": {
+        "minDpPolicy": { "type": "string", "enum": ["dp50", "full100"] },
+        "holdMinutes": { "type": "number" },
+        "rescheduleRule": { "type": "string", "minLength": 3, "maxLength": 120 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["minDpPolicy", "holdMinutes", "rescheduleRule", "updatedAt"]
+    },
+    "Booking": {
+      "title": "Booking",
+      "description": "Customer or walk-in court reservation with payment and match status.",
+      "type": "object",
+      "properties": {
+        "bookingCode": { "type": "string", "minLength": 4, "maxLength": 32, "pattern": "^[a-zA-Z0-9_\\-#]+$" },
+        "courtId": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "courtName": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "date": { "type": "string", "minLength": 10, "maxLength": 10, "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "startHour": { "type": "number" },
+        "durationHours": { "type": "number" },
+        "teamName": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "picName": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "picPhone": { "type": "string", "minLength": 6, "maxLength": 24 },
+        "addons": { "type": "array" },
+        "totalAmount": { "type": "number" },
+        "paidAmount": { "type": "number" },
+        "paymentType": { "type": "string", "enum": ["dp", "full", "pending"] },
+        "paymentMethod": { "type": "string", "minLength": 2, "maxLength": 60 },
+        "paymentStatus": { "type": "string", "enum": ["pending_verification", "dp_verified", "paid", "unpaid"] },
+        "matchStatus": { "type": "string", "enum": ["upcoming", "playing", "completed", "cancelled"] },
+        "recordedBy": { "type": "string", "minLength": 2, "maxLength": 60 },
+        "ownerUid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["bookingCode", "courtId", "courtName", "date", "startHour", "durationHours", "teamName", "picName", "picPhone", "addons", "totalAmount", "paidAmount", "paymentType", "paymentMethod", "paymentStatus", "matchStatus", "recordedBy", "ownerUid", "createdAt", "updatedAt"]
+    },
+    "AvailabilitySlot": {
+      "title": "AvailabilitySlot",
+      "description": "Public slot lock state without customer PII.",
+      "type": "object",
+      "properties": {
+        "courtId": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "date": { "type": "string", "minLength": 10, "maxLength": 10, "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "hour": { "type": "number" },
+        "status": { "type": "string", "enum": ["booked", "dp", "playing", "pending", "maintenance"] },
+        "bookingId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["courtId", "date", "hour", "status", "createdAt", "updatedAt"]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Authorized operator/manager account record.",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "maxLength": 160 },
+        "name": { "type": "string", "maxLength": 100 },
+        "role": { "type": "string", "enum": ["admin", "operator"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["email", "name", "role", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/courts/{courtId}": {
+      "schema": { "$ref": "#/entities/Court" },
+      "description": "Publicly readable court catalog; admin-only writes."
+    },
+    "/pricingRules/{ruleId}": {
+      "schema": { "$ref": "#/entities/PricingRule" },
+      "description": "Publicly readable dynamic pricing rules; admin-only writes."
+    },
+    "/rentalAddons/{addonId}": {
+      "schema": { "$ref": "#/entities/RentalAddon" },
+      "description": "Publicly readable rental add-ons catalog; admin-only writes."
+    },
+    "/bookingSettings/{settingId}": {
+      "schema": { "$ref": "#/entities/BookingSettings" },
+      "description": "Publicly readable arena deposit settings; admin-only writes."
+    },
+    "/bookings/{bookingId}": {
+      "schema": { "$ref": "#/entities/Booking" },
+      "description": "Private customer/operator reservations with PII; readable by owner or admin."
+    },
+    "/availabilitySlots/{slotId}": {
+      "schema": { "$ref": "#/entities/AvailabilitySlot" },
+      "description": "Publicly readable non-PII court slot locks; created atomically with bookings or by admin."
+    },
+    "/admins/{uid}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Operator/Admin RBAC registry; admin-only access."
+    }
+  }
+}

@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"secondary":"#565e74","inverse-surface":"#213145","primary-fixed":"#6ffbbe","error-container":"#ffdad6","on-primary-fixed-variant":"#005236","outline":"#6c7a71","on-tertiary-fixed":"#102000","surface-container":"#e5eeff","on-tertiary":"#ffffff","on-secondary-fixed":"#131b2e","primary-container":"#10b981","on-error-container":"#93000a","secondary-fixed":"#dae2fd","tertiary-container":"#72b400","on-primary-fixed":"#002113","on-tertiary-fixed-variant":"#304f00","on-primary-container":"#00422b","on-primary":"#ffffff","surface":"#f8f9ff","secondary-container":"#dae2fd","error":"#ba1a1a","surface-tint":"#006c49","on-surface":"#0b1c30","secondary-fixed-dim":"#bec6e0","surface-container-highest":"#d3e4fe","background":"#f8f9ff","on-secondary-fixed-variant":"#3f465c","surface-variant":"#d3e4fe","on-secondary-container":"#5c647a","primary-fixed-dim":"#4edea3","tertiary-fixed":"#acf847","on-error":"#ffffff","surface-container-high":"#dce9ff","surface-bright":"#f8f9ff","inverse-on-surface":"#eaf1ff","primary":"#006c49","outline-variant":"#bbcabf","surface-container-lowest":"#ffffff","inverse-primary":"#4edea3","surface-container-low":"#eff4ff","on-tertiary-container":"#254000","on-secondary":"#ffffff","surface-dim":"#cbdbf5","on-background":"#0b1c30","tertiary":"#416900","tertiary-fixed-dim":"#91db2a","on-surface-variant":"#3c4a42"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"margin":"2rem","gutter-mobile":"0.75rem","space-lg":"1.5rem","space-xs":"0.25rem","space-xl":"2.5rem","space-sm":"0.5rem","gutter":"1.5rem","margin-mobile":"1rem","space-md":"1rem"},fontFamily:{"label-md":["Inter"],"body-lg":["Inter"],"headline-sm":["Plus Jakarta Sans"],"body-md":["Inter"],"headline-md":["Plus Jakarta Sans"],"display-hero":["Plus Jakarta Sans"],"label-lg":["Inter"],"label-sm":["Inter"],"display-hero-mobile":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"metric-num":["Plus Jakarta Sans"],"body-sm":["Inter"],"headline-lg-mobile":["Plus Jakarta Sans"]},fontSize:{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"26px","letterSpacing":"-0.005em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"700"}],"display-hero":["48px",{"lineHeight":"56px","letterSpacing":"-0.03em","fontWeight":"800"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"700"}],"display-hero-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"800"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"metric-num":["36px",{"lineHeight":"40px","letterSpacing":"-0.03em","fontWeight":"800"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"700"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between"><div class="flex flex-col"><div class="h-16 px-space-lg flex items-center justify-between bg-surface-container-lowest"><div class="flex items-center gap-space-sm"><img alt="ArenaFutsal Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBSqDnCa_pC-lx3vqXIRFaZm0kQYTwlWByctlMSmWSFCurPxlOGZ0siIn9V6kqz5n37hE_5-oy4BHct49rofOdc543fFGLfsvq33qHEsC5HBfPNOAKg9HZnPbhqLbBFhl2EkyTWpTD_-kl5xm_l3TclXatUcuzr6ObohH2QPatqhUR_uUWNLDNCekhPWiMbHiwhwtyv6o6LTXHMV35-BUGy6zOveWNGZhFGhHXIJV79"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">ArenaFutsal</span><span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider mt-1">Pro Management</span></div></div></div><div class="px-space-md py-space-sm"><div class="bg-surface-container-low rounded-xl p-space-sm flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface uppercase tracking-wide">Mode Admin / Operator</span></div><button class="bg-surface-container-lowest text-primary hover:bg-primary hover:text-on-primary font-label-sm text-label-sm px-space-xs py-0.5 rounded transition-colors" title="Beralih ke Portal Pelanggan" type="button">Switch</button></div></div><nav class="flex flex-col gap-1 px-space-md mt-space-sm" data-active-classes="bg-primary-container text-on-primary-container font-label-lg rounded-xl shadow-sm"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="dashboard-operasional" href="#"><span class="material-symbols-outlined text-xl">dashboard</span><span>Dashboard Operasional</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm transition-all bg-primary-container text-on-primary-container font-label-lg rounded-xl shadow-sm" data-path="jadwal-dan-reservasi" href="#"><span class="material-symbols-outlined text-xl">calendar_month</span><span>Jadwal &amp; Reservasi</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="master-data-lapangan-dan-tarif" href="#"><span class="material-symbols-outlined text-xl">sports_soccer</span><span>Master Data Lapangan</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="katalog-lapangan-dan-booking-pelanggan" href="#"><span class="material-symbols-outlined text-xl">storefront</span><span>Portal Pelanggan</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="laporan-dan-transaksi" href="#"><span class="material-symbols-outlined text-xl">payments</span><span>Laporan &amp; Keuangan</span></a></nav></div><div class="p-space-md bg-surface-container-lowest"><div class="bg-surface-container-low rounded-xl p-space-sm flex items-center gap-space-sm"><div class="w-9 h-9 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-headline-sm text-headline-sm">5</div><div class="flex flex-col"><span class="font-label-sm text-label-sm text-on-surface">Arena Matras Vinyl &amp; Rumput</span><span class="font-body-sm text-body-sm text-on-surface-variant">4 Aktif | 1 Maintenance</span></div></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40"><div class="h-16 w-full px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md flex-1 max-w-xl"><div class="relative w-full"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-lg">search</span><input class="w-full pl-9 pr-4 py-2 bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-1 focus:ring-primary transition-all" placeholder="Cari kode booking, nama penyewa, atau nomor lapangan..." type="text"/></div><div class="hidden xl:flex items-center gap-space-xs bg-surface-container-low px-space-sm py-1.5 rounded-lg text-on-surface"><span class="material-symbols-outlined text-primary text-base">event</span><span class="font-label-sm text-label-sm whitespace-nowrap">Hari Ini: 24 Okt 2024</span></div></div><div class="flex items-center gap-space-md"><div class="relative"><button class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" title="Notifikasi Booking" type="button"><span class="material-symbols-outlined text-xl">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button></div><div class="h-6 w-px bg-surface-container-high hidden sm:block"></div><div class="flex items-center gap-space-sm"><div class="flex flex-col text-right hidden md:flex"><span class="font-label-md text-label-md text-on-surface leading-tight">Bambang Pratama</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Facility Manager</span></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary-container" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDO1SBRTDsZ1e-_vmyXFZ9JMPnpZutuWxM6cPkXkOLFa2SvoI3WQs_QJzEISfs7EJQNJwuO0NMUgiIjN9Fmjr_FW6IDcZczmUVhcu9EUzrLCq21CVCrtCIyvUMDQJGlTCLbal2Ho5_BkEtBQMyIPUnHpSCwdySkd3akqy9QIqxt5nh1922AqRRHJuVIsKXotDzhKctK8pNVkIi3DNshkNNH7vFTpC4cW3U7apEvQBU4"/></div></div></div></header><main class="w-full pt-16 bg-surface px-space-lg py-space-lg"><div class="flex flex-col w-full">
+<!-- Top Command & Action Bar -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md mb-space-lg">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs mb-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Operasional Arena</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-secondary">Zona Waktu WIB (UTC+7)</span>
+</div>
+<h1 class="font-headline-md text-headline-md text-on-surface tracking-tight">Manajemen Reservasi &amp; Jadwal Lapangan</h1>
+</div>
+<!-- Quick Export / Reminder Triggers -->
+<div class="flex items-center gap-space-sm flex-wrap">
+<button class="flex items-center gap-space-xs bg-primary text-on-primary hover:bg-primary-container hover:text-on-primary-container px-space-md py-2.5 rounded-lg shadow-sm font-label-lg text-label-lg transition-colors" id="openQuickBookingBtn" type="button">
+<span class="material-symbols-outlined text-lg">add_circle</span>
+<span>Reservasi Baru (F2)</span>
+</button>
+<button class="flex items-center gap-space-xs bg-surface-container-lowest text-on-surface hover:bg-surface-container-low px-space-md py-2.5 rounded-lg shadow-sm font-label-lg text-label-lg transition-colors" onclick="kirimReminderMasal()" type="button">
+<span class="material-symbols-outlined text-lg text-primary">chat</span>
+<span>Kirim Reminder WA</span>
+</button>
+<button class="flex items-center gap-space-xs bg-surface-container-lowest text-on-surface hover:bg-surface-container-low px-space-md py-2.5 rounded-lg shadow-sm font-label-lg text-label-lg transition-colors" onclick="window.print()" type="button">
+<span class="material-symbols-outlined text-lg text-secondary">print</span>
+<span>Cetak Jadwal</span>
+</button>
+<button class="flex items-center gap-space-xs bg-surface-container-high text-on-surface hover:bg-surface-container px-space-md py-2.5 rounded-lg font-label-lg text-label-lg transition-colors" id="toggleDrawerBtn" type="button">
+<span class="material-symbols-outlined text-lg text-primary">analytics</span>
+<span>Ringkasan Harian</span>
+</button>
+</div>
+</div>
+<!-- Operational Filter & Navigation Ribbon -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-md mb-space-lg flex flex-col gap-space-md">
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-space-md">
+<!-- Date Selector Ribbon -->
+<div class="flex items-center gap-space-sm flex-wrap">
+<div class="flex items-center bg-surface-container-low rounded-lg p-1">
+<button class="p-1.5 rounded hover:bg-surface-container-lowest text-on-surface transition-colors" id="btnPrevDay" title="Hari Sebelumnya" type="button">
+<span class="material-symbols-outlined text-base">chevron_left</span>
+</button>
+<div class="px-space-md py-1 flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-base">calendar_today</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold" id="currentDateDisplay">Kamis, 24 Oktober 2024</span>
+</div>
+<button class="p-1.5 rounded hover:bg-surface-container-lowest text-on-surface transition-colors" id="btnNextDay" title="Hari Berikutnya" type="button">
+<span class="material-symbols-outlined text-base">chevron_right</span>
+</button>
+</div>
+<button class="bg-surface-container-low text-primary hover:bg-primary hover:text-on-primary font-label-md text-label-md px-space-md py-2 rounded-lg transition-colors font-semibold" id="btnToday" type="button">
+          Hari Ini
+        </button>
+<div class="flex items-center bg-surface-container-low p-1 rounded-lg">
+<button class="view-toggle-btn px-space-md py-1.5 rounded-lg font-label-md text-label-md bg-surface-container-lowest text-on-surface shadow-sm font-semibold" type="button">Harian</button>
+<button class="view-toggle-btn px-space-md py-1.5 rounded-lg font-label-md text-label-md text-secondary hover:text-on-surface transition-colors" type="button">Mingguan</button>
+<button class="view-toggle-btn px-space-md py-1.5 rounded-lg font-label-md text-label-md text-secondary hover:text-on-surface transition-colors" type="button">Timeline List</button>
+</div>
+</div>
+<!-- Court Visibility Filter -->
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-label-sm text-label-sm text-secondary mr-1 uppercase">Filter Lapangan:</span>
+<button class="court-filter-btn px-space-sm py-1.5 rounded-lg font-label-sm text-label-sm bg-inverse-surface text-inverse-on-surface font-semibold" data-court="all" type="button">Semua (4)</button>
+<button class="court-filter-btn px-space-sm py-1.5 rounded-lg font-label-sm text-label-sm bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors" data-court="1" type="button">Lap. 1 (Vinyl A)</button>
+<button class="court-filter-btn px-space-sm py-1.5 rounded-lg font-label-sm text-label-sm bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors" data-court="2" type="button">Lap. 2 (Vinyl B)</button>
+<button class="court-filter-btn px-space-sm py-1.5 rounded-lg font-label-sm text-label-sm bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors" data-court="3" type="button">Lap. 3 (Sintetis)</button>
+<button class="court-filter-btn px-space-sm py-1.5 rounded-lg font-label-sm text-label-sm bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors" data-court="4" type="button">Lap. 4 (Interlock)</button>
+</div>
+</div>
+<!-- Status Legend -->
+<div class="bg-surface-container-low/70 rounded-lg p-space-sm flex items-center justify-between flex-wrap gap-space-sm text-on-surface">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-sm">palette</span>
+<span class="font-label-sm text-label-sm font-bold text-secondary uppercase tracking-wider">Status Slot:</span>
+</div>
+<div class="flex items-center gap-space-md flex-wrap font-label-sm text-label-sm">
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-primary-container"></span>
+<span class="text-on-surface">Tersedia (Klik untuk Booking)</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-inverse-surface"></span>
+<span class="text-on-surface">Booking Lunas</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-amber-500"></span>
+<span class="text-on-surface">DP Terverifikasi</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-error animate-pulse"></span>
+<span class="text-on-surface">Sedang Main (In-Progress)</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-yellow-400"></span>
+<span class="text-on-surface">Booking Offline / Walk-in Pending</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-secondary-fixed-dim"></span>
+<span class="text-on-surface">Maintenance / Steril</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Primary Interactive Schedule Grid + Drawer Container -->
+<div class="grid grid-cols-1 xl:grid-cols-4 gap-space-lg items-start">
+<!-- Timeline Matrix: 3 Columns on XL -->
+<div class="xl:col-span-3 flex flex-col bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<!-- Matrix Header: Courts Info -->
+<div class="grid grid-cols-12 bg-surface-container-low text-on-surface sticky top-16 z-20 shadow-sm">
+<div class="col-span-2 p-space-md flex flex-col justify-center bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider">Jam</span>
+<span class="font-body-sm text-body-sm text-on-surface font-semibold">07:00 - 24:00</span>
+</div>
+<div class="col-span-10 grid grid-cols-4 divide-x divide-transparent">
+<div class="p-space-md flex flex-col bg-surface-container-lowest/80">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Lapangan 1</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-primary-fixed text-on-primary-fixed font-bold">Vinyl</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary mt-0.5">Rp 175.000 / jam</span>
+</div>
+<div class="p-space-md flex flex-col bg-surface-container-lowest/80">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Lapangan 2</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-primary-fixed text-on-primary-fixed font-bold">Vinyl</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary mt-0.5">Rp 175.000 / jam</span>
+</div>
+<div class="p-space-md flex flex-col bg-surface-container-lowest/80">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Lapangan 3</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-tertiary-container text-on-tertiary font-bold">Rumput</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary mt-0.5">Rp 150.000 / jam</span>
+</div>
+<div class="p-space-md flex flex-col bg-surface-container-lowest/80">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Lapangan 4</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-bold">Interlock</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary mt-0.5">Rp 160.000 / jam</span>
+</div>
+</div>
+</div>
+<!-- Matrix Rows: Hour by Hour -->
+<div class="divide-y divide-surface-container-low max-h-[880px] overflow-y-auto">
+<!-- 07:00 - 08:00 -->
+<div class="grid grid-cols-12 min-h-[76px] hover:bg-surface-container-low/20 transition-colors">
+<div class="col-span-2 p-space-sm flex items-center justify-center font-label-md text-label-md font-bold text-secondary bg-surface-container-low/40">
+            07:00
+          </div>
+<div class="col-span-10 grid grid-cols-4 gap-2 p-2">
+<!-- Lap 1 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 1 - Vinyl', '07:00 - 08:00', 175000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+<!-- Lap 2 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 2 - Vinyl', '07:00 - 08:00', 175000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+<!-- Lap 3 Maintenance -->
+<div class="h-full rounded-lg bg-surface-container-high p-2 flex flex-col justify-center">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-sm">cleaning_services</span>
+<span class="font-label-sm text-label-sm font-semibold">Penyisiran Rumput</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary text-[10px]">Steril Rutin Pagi</span>
+</div>
+<!-- Lap 4 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 4 - Interlock', '07:00 - 08:00', 160000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+</div>
+</div>
+<!-- 08:00 - 09:00 -->
+<div class="grid grid-cols-12 min-h-[76px] hover:bg-surface-container-low/20 transition-colors">
+<div class="col-span-2 p-space-sm flex items-center justify-center font-label-md text-label-md font-bold text-secondary bg-surface-container-low/40">
+            08:00
+          </div>
+<div class="col-span-10 grid grid-cols-4 gap-2 p-2">
+<!-- Lap 1 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 1 - Vinyl', '08:00 - 09:00', 175000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+<!-- Lap 2 Yellow Offline Pending -->
+<div class="h-full rounded-lg bg-amber-50 p-2 shadow-sm flex flex-col justify-between cursor-pointer hover:bg-amber-100 transition-colors" onclick="tampilDetailBooking('BK-2410-098', 'SD Al-Azhar Class Match', 'Pak Surya (0813-8890-112)', 'Lap 2 (Vinyl)', '08:00 - 09:00', 'Offline Telepon', 'Belum DP', 'Kasir Bambang')">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold text-amber-900 truncate">SD Al-Azhar Class Match</span>
+<span class="font-label-sm text-label-sm px-1 rounded bg-amber-200 text-amber-900 font-bold">Walk-in</span>
+</div>
+<div class="flex items-center justify-between text-amber-800">
+<span class="font-body-sm text-body-sm text-[11px] truncate">Pak Surya (0813-8890-xxxx)</span>
+<span class="font-label-sm text-label-sm font-bold">Unpaid</span>
+</div>
+</div>
+<!-- Lap 3 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 3 - Rumput', '08:00 - 09:00', 150000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+<!-- Lap 4 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 4 - Interlock', '08:00 - 09:00', 160000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+</div>
+</div>
+<!-- 09:00 - 10:00 (ITB 2-hours multi slot Start) -->
+<div class="grid grid-cols-12 min-h-[82px] hover:bg-surface-container-low/20 transition-colors">
+<div class="col-span-2 p-space-sm flex items-center justify-center font-label-md text-label-md font-bold text-secondary bg-surface-container-low/40">
+            09:00
+          </div>
+<div class="col-span-10 grid grid-cols-4 gap-2 p-2">
+<!-- Lap 1: Komunitas Futsal ITB (Lunas QRIS) Part 1 -->
+<div class="h-full rounded-lg bg-inverse-surface text-inverse-on-surface p-2 shadow-sm flex flex-col justify-between cursor-pointer hover:opacity-95 transition-all" onclick="tampilDetailBooking('BK-2410-101', 'Komunitas Futsal ITB', 'Dimas Prasetyo (0812-7721-001)', 'Lap 1 (Vinyl)', '09:00 - 11:00 (2 Jam)', 'Lunas (QRIS Midtrans)', 'Rp 350.000', 'Auto Online')">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold truncate">Komunitas Futsal ITB</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-primary-container text-on-primary-container font-bold">LUNAS</span>
+</div>
+<div class="flex items-center justify-between text-inverse-on-surface/80">
+<span class="font-body-sm text-body-sm text-[11px] flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">person</span> Dimas (0812-7721)
+                </span>
+<span class="font-label-sm text-label-sm text-primary-fixed">Jam 1 / 2</span>
+</div>
+</div>
+<!-- Lap 2 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 2 - Vinyl', '09:00 - 10:00', 175000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+<!-- Lap 3 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 3 - Rumput', '09:00 - 10:00', 150000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+<!-- Lap 4 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 4 - Interlock', '09:00 - 10:00', 160000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+</div>
+</div>
+<!-- 10:00 - 11:00 (ITB Part 2) -->
+<div class="grid grid-cols-12 min-h-[82px] hover:bg-surface-container-low/20 transition-colors">
+<div class="col-span-2 p-space-sm flex items-center justify-center font-label-md text-label-md font-bold text-secondary bg-surface-container-low/40">
+            10:00
+          </div>
+<div class="col-span-10 grid grid-cols-4 gap-2 p-2">
+<!-- Lap 1 ITB Part 2 -->
+<div class="h-full rounded-lg bg-inverse-surface/90 text-inverse-on-surface p-2 shadow-sm flex flex-col justify-between cursor-pointer hover:opacity-95 transition-all" onclick="tampilDetailBooking('BK-2410-101', 'Komunitas Futsal ITB', 'Dimas Prasetyo (0812-7721-001)', 'Lap 1 (Vinyl)', '09:00 - 11:00 (2 Jam)', 'Lunas (QRIS Midtrans)', 'Rp 350.000', 'Auto Online')">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold truncate">Komunitas Futsal ITB</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-primary-container text-on-primary-container font-bold">LUNAS</span>
+</div>
+<div class="flex items-center justify-between text-inverse-on-surface/80">
+<span class="font-body-sm text-body-sm text-[11px]">Tambahan: 1 Botol Galon</span>
+<span class="font-label-sm text-label-sm text-primary-fixed">Jam 2 / 2</span>
+</div>
+</div>
+<!-- Lap 2 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 2 - Vinyl', '10:00 - 11:00', 175000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+<!-- Lap 3 Sparring DP 50% -->
+<div class="h-full rounded-lg bg-amber-600 text-white p-2 shadow-sm flex flex-col justify-between cursor-pointer hover:bg-amber-700 transition-colors" onclick="tampilDetailBooking('BK-2410-105', 'Akademi Young Stars U-16', 'Coach Rian (0877-1234-998)', 'Lap 3 (Rumput)', '10:00 - 11:00', 'DP 50% (BCA Transfer)', 'Sisa Rp 75.000', 'Kasir Bambang')">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold truncate">Akademi Young Stars</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-amber-800 text-white font-bold">DP 50%</span>
+</div>
+<div class="flex items-center justify-between text-white/90">
+<span class="font-body-sm text-body-sm text-[11px]">Sisa: Rp 75.000</span>
+<span class="font-label-sm text-label-sm">Coach Rian</span>
+</div>
+</div>
+<!-- Lap 4 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 4 - Interlock', '10:00 - 11:00', 160000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+</div>
+</div>
+<!-- 14:00 - 15:00 (Afternoon Sparring Cup SMA 3) -->
+<div class="grid grid-cols-12 min-h-[82px] hover:bg-surface-container-low/20 transition-colors">
+<div class="col-span-2 p-space-sm flex items-center justify-center font-label-md text-label-md font-bold text-secondary bg-surface-container-low/40">
+            14:00
+          </div>
+<div class="col-span-10 grid grid-cols-4 gap-2 p-2">
+<!-- Lap 1 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 1 - Vinyl', '14:00 - 15:00', 175000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+<!-- Lap 2 Sparring Cup SMA 3 (DP 50%) -->
+<div class="h-full rounded-lg bg-amber-600 text-white p-2 shadow-sm flex flex-col justify-between cursor-pointer hover:bg-amber-700 transition-colors" onclick="tampilDetailBooking('BK-2410-142', 'Sparring Cup SMA 3', 'Aldi Kurnia (0852-1144-889)', 'Lap 2 (Vinyl)', '14:00 - 15:00', 'DP 50% Kasir', 'Sisa Rp 87.500', 'Kasir: Bambang')">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold truncate">Sparring Cup SMA 3</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-amber-800 text-white font-bold">DP 50%</span>
+</div>
+<div class="flex items-center justify-between text-white/90">
+<span class="font-body-sm text-body-sm text-[11px]">Kasir: Bambang</span>
+<span class="font-label-sm text-label-sm font-semibold">Tagihan: Rp 87.500</span>
+</div>
+</div>
+<!-- Lap 3 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 3 - Rumput', '14:00 - 15:00', 150000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+<!-- Lap 4 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 4 - Interlock', '14:00 - 15:00', 160000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+</div>
+</div>
+<!-- 16:00 - 17:00 (Current Hour: In Progress Highlight) -->
+<div class="grid grid-cols-12 min-h-[82px] bg-primary/5">
+<div class="col-span-2 p-space-sm flex flex-col items-center justify-center font-label-md text-label-md font-bold text-primary bg-primary-fixed/20 relative">
+<span class="text-xs uppercase tracking-wider font-extrabold text-primary">SEKARANG</span>
+<span class="text-base font-bold">16:00</span>
+<span class="w-2 h-2 rounded-full bg-error animate-ping absolute top-2 right-2"></span>
+</div>
+<div class="col-span-10 grid grid-cols-4 gap-2 p-2">
+<!-- Lap 1: IN PROGRESS MATCH -->
+<div class="h-full rounded-lg bg-error text-on-error p-2 shadow-sm flex flex-col justify-between cursor-pointer hover:opacity-95 transition-all" onclick="tampilDetailBooking('BK-2410-161', 'Bank Mandiri Regional FC', 'Hadi Wijaya (0811-9002-12)', 'Lap 1 (Vinyl)', '16:00 - 17:00', 'SEDANG BERMAIN', 'Lunas Online', 'Operator: Bambang')">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold truncate">Bank Mandiri Regional</span>
+<span class="flex items-center gap-1 font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-on-error text-error font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-error animate-pulse"></span> MAIN
+                </span>
+</div>
+<div class="flex items-center justify-between text-on-error/90">
+<span class="font-body-sm text-body-sm text-[11px]">Sisa Main: 22 Menit</span>
+<span class="font-label-sm text-label-sm font-semibold">Kunci Loker #04</span>
+</div>
+</div>
+<!-- Lap 2: IN PROGRESS MATCH -->
+<div class="h-full rounded-lg bg-error text-on-error p-2 shadow-sm flex flex-col justify-between cursor-pointer hover:opacity-95 transition-all" onclick="tampilDetailBooking('BK-2410-162', 'Telkom Runners Ballers', 'Budi Santoso (0812-4433-21)', 'Lap 2 (Vinyl)', '16:00 - 18:00', 'SEDANG BERMAIN', 'Lunas Transfer', 'Operator: Bambang')">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold truncate">Telkom Runners</span>
+<span class="flex items-center gap-1 font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-on-error text-error font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-error animate-pulse"></span> MAIN
+                </span>
+</div>
+<div class="flex items-center justify-between text-on-error/90">
+<span class="font-body-sm text-body-sm text-[11px]">Wasit: Kang Asep</span>
+<span class="font-label-sm text-label-sm">Jam 1 / 2</span>
+</div>
+</div>
+<!-- Lap 3 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 3 - Rumput', '16:00 - 17:00', 150000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking Cepat</span>
+</button>
+<!-- Lap 4 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 4 - Interlock', '16:00 - 17:00', 160000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking Cepat</span>
+</button>
+</div>
+</div>
+<!-- 19:00 - 20:00 (PEAK TIME EVENING) -->
+<div class="grid grid-cols-12 min-h-[82px] hover:bg-surface-container-low/20 transition-colors">
+<div class="col-span-2 p-space-sm flex items-center justify-center font-label-md text-label-md font-bold text-secondary bg-surface-container-low/40">
+            19:00 <span class="ml-1 text-[10px] text-primary font-bold">PEAK</span>
+</div>
+<div class="col-span-10 grid grid-cols-4 gap-2 p-2">
+<!-- Lap 1 FC Mandiri United (Peak Time) -->
+<div class="h-full rounded-lg bg-inverse-surface text-inverse-on-surface p-2 shadow-sm flex flex-col justify-between cursor-pointer hover:opacity-95 transition-all" onclick="tampilDetailBooking('BK-2410-191', 'FC Mandiri United', 'Rahmat Hidayat (0812-9901-22)', 'Lap 1 (Vinyl)', '19:00 - 21:00 (2 Jam)', 'Lunas Online', 'Rp 420.000 (Incl. Rompi + Wasit)', 'Auto Online')">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold truncate">FC Mandiri United</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-primary-container text-on-primary-container font-bold">LUNAS</span>
+</div>
+<div class="flex items-center justify-between text-inverse-on-surface/80">
+<span class="font-body-sm text-body-sm text-[11px] truncate">+2 Rompi &amp; Wasit Resmi</span>
+<span class="font-label-sm text-label-sm text-primary-fixed">Jam 1/2</span>
+</div>
+</div>
+<!-- Lap 2 Garuda Muda Sparring (Lunas) -->
+<div class="h-full rounded-lg bg-inverse-surface text-inverse-on-surface p-2 shadow-sm flex flex-col justify-between cursor-pointer hover:opacity-95 transition-all" onclick="tampilDetailBooking('BK-2410-192', 'Garuda Muda FC', 'Faris (0813-0099-88)', 'Lap 2 (Vinyl)', '19:00 - 20:00', 'Lunas Online', 'Rp 175.000', 'Auto Online')">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold truncate">Garuda Muda FC</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-primary-container text-on-primary-container font-bold">LUNAS</span>
+</div>
+<div class="flex items-center justify-between text-inverse-on-surface/80">
+<span class="font-body-sm text-body-sm text-[11px]">PIC: Faris</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed">Full Court</span>
+</div>
+</div>
+<!-- Lap 3 Liga Alumni UI (DP) -->
+<div class="h-full rounded-lg bg-amber-600 text-white p-2 shadow-sm flex flex-col justify-between cursor-pointer hover:bg-amber-700 transition-colors" onclick="tampilDetailBooking('BK-2410-193', 'Liga Alumni UI', 'Ir. Doni (0818-7711-22)', 'Lap 3 (Rumput)', '19:00 - 21:00', 'DP Terverifikasi', 'Sisa Rp 150.000', 'Kasir Bambang')">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold truncate">Liga Alumni UI</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-amber-800 text-white font-bold">DP 50%</span>
+</div>
+<div class="flex items-center justify-between text-white/90">
+<span class="font-body-sm text-body-sm text-[11px]">Sisa: Rp 150.000</span>
+<span class="font-label-sm text-label-sm">Jam 1/2</span>
+</div>
+</div>
+<!-- Lap 4 Pojok Futsal Club -->
+<div class="h-full rounded-lg bg-inverse-surface text-inverse-on-surface p-2 shadow-sm flex flex-col justify-between cursor-pointer hover:opacity-95 transition-all" onclick="tampilDetailBooking('BK-2410-194', 'Pojok Futsal Club', 'Eko W (0878-1928-11)', 'Lap 4 (Interlock)', '19:00 - 20:00', 'Lunas QRIS', 'Rp 160.000', 'Kasir Bambang')">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold truncate">Pojok Futsal Club</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-primary-container text-on-primary-container font-bold">LUNAS</span>
+</div>
+<div class="flex items-center justify-between text-inverse-on-surface/80">
+<span class="font-body-sm text-body-sm text-[11px]">Kasir Bambang</span>
+<span class="font-label-sm text-label-sm text-primary-fixed">Check-in OK</span>
+</div>
+</div>
+</div>
+</div>
+<!-- 20:00 - 21:00 (PEAK TIME CONTINUED) -->
+<div class="grid grid-cols-12 min-h-[82px] hover:bg-surface-container-low/20 transition-colors">
+<div class="col-span-2 p-space-sm flex items-center justify-center font-label-md text-label-md font-bold text-secondary bg-surface-container-low/40">
+            20:00 <span class="ml-1 text-[10px] text-primary font-bold">PEAK</span>
+</div>
+<div class="col-span-10 grid grid-cols-4 gap-2 p-2">
+<!-- Lap 1 FC Mandiri United Part 2 -->
+<div class="h-full rounded-lg bg-inverse-surface/90 text-inverse-on-surface p-2 shadow-sm flex flex-col justify-between cursor-pointer hover:opacity-95 transition-all" onclick="tampilDetailBooking('BK-2410-191', 'FC Mandiri United', 'Rahmat Hidayat (0812-9901-22)', 'Lap 1 (Vinyl)', '19:00 - 21:00 (2 Jam)', 'Lunas Online', 'Rp 420.000', 'Auto Online')">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold truncate">FC Mandiri United</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-primary-container text-on-primary-container font-bold">LUNAS</span>
+</div>
+<div class="flex items-center justify-between text-inverse-on-surface/80">
+<span class="font-body-sm text-body-sm text-[11px]">Sewa 2 Rompi + Wasit</span>
+<span class="font-label-sm text-label-sm text-primary-fixed">Jam 2/2</span>
+</div>
+</div>
+<!-- Lap 2 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 2 - Vinyl', '20:00 - 21:00', 175000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+<!-- Lap 3 Liga Alumni UI Part 2 -->
+<div class="h-full rounded-lg bg-amber-600/95 text-white p-2 shadow-sm flex flex-col justify-between cursor-pointer hover:bg-amber-700 transition-colors" onclick="tampilDetailBooking('BK-2410-193', 'Liga Alumni UI', 'Ir. Doni (0818-7711-22)', 'Lap 3 (Rumput)', '19:00 - 21:00', 'DP Terverifikasi', 'Sisa Rp 150.000', 'Kasir Bambang')">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold truncate">Liga Alumni UI</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-amber-800 text-white font-bold">DP 50%</span>
+</div>
+<div class="flex items-center justify-between text-white/90">
+<span class="font-body-sm text-body-sm text-[11px]">Tagihan Sisa Belum Bayar</span>
+<span class="font-label-sm text-label-sm">Jam 2/2</span>
+</div>
+</div>
+<!-- Lap 4 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 4 - Interlock', '20:00 - 21:00', 160000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+</div>
+</div>
+<!-- 21:00 - 22:00 -->
+<div class="grid grid-cols-12 min-h-[76px] hover:bg-surface-container-low/20 transition-colors">
+<div class="col-span-2 p-space-sm flex items-center justify-center font-label-md text-label-md font-bold text-secondary bg-surface-container-low/40">
+            21:00
+          </div>
+<div class="col-span-10 grid grid-cols-4 gap-2 p-2">
+<!-- Lap 1 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 1 - Vinyl', '21:00 - 22:00', 175000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+<!-- Lap 2 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 2 - Vinyl', '21:00 - 22:00', 175000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+<!-- Lap 3 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 3 - Rumput', '21:00 - 22:00', 150000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+<!-- Lap 4 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 4 - Interlock', '21:00 - 22:00', 160000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+</div>
+</div>
+<!-- 22:00 - 23:00 -->
+<div class="grid grid-cols-12 min-h-[76px] hover:bg-surface-container-low/20 transition-colors">
+<div class="col-span-2 p-space-sm flex items-center justify-center font-label-md text-label-md font-bold text-secondary bg-surface-container-low/40">
+            22:00
+          </div>
+<div class="col-span-10 grid grid-cols-4 gap-2 p-2">
+<!-- Lap 1 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 1 - Vinyl', '22:00 - 23:00', 175000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+<!-- Lap 2 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 2 - Vinyl', '22:00 - 23:00', 175000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+<!-- Lap 3 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 3 - Rumput', '22:00 - 23:00', 150000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+<!-- Lap 4 Empty -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 4 - Interlock', '22:00 - 23:00', 160000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Slot Tersedia</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+</div>
+</div>
+<!-- 23:00 - 24:00 (Closing) -->
+<div class="grid grid-cols-12 min-h-[76px] hover:bg-surface-container-low/20 transition-colors">
+<div class="col-span-2 p-space-sm flex items-center justify-center font-label-md text-label-md font-bold text-secondary bg-surface-container-low/40">
+            23:00
+          </div>
+<div class="col-span-10 grid grid-cols-4 gap-2 p-2">
+<!-- All Late Night Clean / Open Slots -->
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 1 - Vinyl', '23:00 - 24:00', 150000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Late Night Promo</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 2 - Vinyl', '23:00 - 24:00', 150000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Late Night Promo</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 3 - Rumput', '23:00 - 24:00', 130000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Late Night Promo</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+<button class="h-full rounded-lg bg-surface-container-low/50 hover:bg-primary-fixed/40 p-2 text-left flex flex-col justify-between transition-all group" onclick="bukaModalBooking('Lap. 4 - Interlock', '23:00 - 24:00', 140000)">
+<span class="font-label-sm text-label-sm text-secondary group-hover:text-primary font-medium">Late Night Promo</span>
+<span class="font-label-sm text-label-sm text-primary font-bold opacity-0 group-hover:opacity-100">+ Booking</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Daily Summary & Real-time Operations Drawer / Side Panel (1 Column on XL) -->
+<div class="xl:col-span-1 flex flex-col gap-space-lg">
+<!-- Key KPI Stack -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-xl">insights</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">Ringkasan Hari Ini</span>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-bold">Live Data</span>
+</div>
+<!-- Metric 1: Hours Booked -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-secondary">Total Jam Tersewa</span>
+<span class="font-metric-num text-metric-num text-on-surface leading-none mt-1">34 <span class="text-headline-sm font-semibold text-secondary">Jam</span></span>
+</div>
+<div class="w-12 h-12 rounded-full bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-2xl">timer</span>
+</div>
+</div>
+<!-- Metric 2: Estimated Revenue -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-secondary">Estimasi Omset Hari Ini</span>
+<span class="font-headline-md text-headline-md font-extrabold text-primary leading-tight mt-1">Rp 6.120.000</span>
+<span class="font-label-sm text-label-sm text-secondary mt-0.5">Termasuk DP Masuk &amp; F&amp;B</span>
+</div>
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-2xl">payments</span>
+</div>
+</div>
+<!-- Court Occupancy Breakdown -->
+<div class="flex flex-col gap-space-xs pt-2">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface font-semibold">Okupansi Tertinggi:</span>
+<span class="text-primary font-bold">Lap 1 Vinyl (92%)</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 92%"></div>
+</div>
+<div class="grid grid-cols-3 gap-2 mt-2 pt-2 text-center text-secondary font-label-sm text-label-sm">
+<div class="bg-surface-container-low p-1.5 rounded-lg">
+<span class="block text-[10px] text-secondary">Lap 2</span>
+<span class="font-bold text-on-surface">78%</span>
+</div>
+<div class="bg-surface-container-low p-1.5 rounded-lg">
+<span class="block text-[10px] text-secondary">Lap 3</span>
+<span class="font-bold text-on-surface">65%</span>
+</div>
+<div class="bg-surface-container-low p-1.5 rounded-lg">
+<span class="block text-[10px] text-secondary">Lap 4</span>
+<span class="font-bold text-on-surface">70%</span>
+</div>
+</div>
+</div>
+<!-- Operator Visual Pitch Mini Preview -->
+<div class="relative rounded-xl overflow-hidden shadow-sm mt-1 h-36">
+<div class="w-full h-full bg-cover bg-center" data-alt="A brightly lit, clean indoor futsal court with green vinyl flooring, crisp white boundary lines, professional halogen floodlights overhead, and stadium spectator seating in the background, modern athletic sports facility interior photograph." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDRvaB3H0WG3REGfBNTw8wALMqaeI1bd0xxRZXzlv8ym_x_1ancOMmKtQrA-PhC6GwKjT5-lnTYzQV4TZfK6S7fa3MV9a5KIKCcj-zPw6AFQeE3Ckt_U3gbc9URjd-DfObYOIJvcJjBvSfhD9J_bEP06JMDaJf1PRt1q1Fev0ifmxejDo_vaJMfiImm477uOHncVBc4EIhDrvdakdDa3eItn9kVxnoTRKMTi_bNcCaM')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-inverse-surface/30 to-transparent p-space-sm flex flex-col justify-end">
+<div class="flex items-center justify-between text-white">
+<div class="flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-ping"></span>
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider">CCTV Pitch 1 - Vinyl</span>
+</div>
+<span class="font-body-sm text-body-sm text-[11px] text-primary-fixed">Kondisi Lapangan Bersih</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Next 2 Hours Check-in Checklist -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-amber-600 text-xl">checklist_rtl</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">Jadwal 2 Jam Kedepan</span>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container-high px-2 py-0.5 rounded font-bold text-secondary">Check-in</span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Upcoming Item 1 -->
+<div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col gap-1.5 hover:bg-surface-container transition-colors">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-on-surface">FC Mandiri United</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-inverse-surface text-inverse-on-surface">19:00 WIB</span>
+</div>
+<div class="flex items-center justify-between text-secondary font-body-sm text-body-sm">
+<span>Lap 1 (Vinyl) • 2 Jam</span>
+<span class="text-primary font-semibold">Lunas</span>
+</div>
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 py-1 rounded bg-primary text-on-primary font-label-sm text-label-sm font-semibold hover:bg-primary-container transition-colors text-center" onclick="bukaModalCheckIn('FC Mandiri United', 'Lap 1', '0812-9901-22')" type="button">
+                Proses Check-in
+              </button>
+<button class="p-1 rounded bg-surface-container text-primary hover:bg-primary-fixed transition-colors" onclick="kirimWhatsAppDirect('0812-9901-22', 'FC Mandiri United')" title="Chat WhatsApp PIC" type="button">
+<span class="material-symbols-outlined text-base">chat</span>
+</button>
+</div>
+</div>
+<!-- Upcoming Item 2 -->
+<div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col gap-1.5 hover:bg-surface-container transition-colors">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-on-surface">Garuda Muda FC</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-inverse-surface text-inverse-on-surface">19:00 WIB</span>
+</div>
+<div class="flex items-center justify-between text-secondary font-body-sm text-body-sm">
+<span>Lap 2 (Vinyl) • 1 Jam</span>
+<span class="text-primary font-semibold">Lunas</span>
+</div>
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 py-1 rounded bg-primary text-on-primary font-label-sm text-label-sm font-semibold hover:bg-primary-container transition-colors text-center" onclick="bukaModalCheckIn('Garuda Muda FC', 'Lap 2', '0813-0099-88')" type="button">
+                Proses Check-in
+              </button>
+<button class="p-1 rounded bg-surface-container text-primary hover:bg-primary-fixed transition-colors" onclick="kirimWhatsAppDirect('0813-0099-88', 'Garuda Muda FC')" title="Chat WhatsApp PIC" type="button">
+<span class="material-symbols-outlined text-base">chat</span>
+</button>
+</div>
+</div>
+<!-- Upcoming Item 3 (DP Warning) -->
+<div class="p-space-sm rounded-xl bg-amber-50 flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-amber-950">Liga Alumni UI</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-amber-200 text-amber-900 font-bold">19:00 WIB</span>
+</div>
+<div class="flex items-center justify-between text-amber-900 font-body-sm text-body-sm">
+<span>Lap 3 (Rumput) • 2 Jam</span>
+<span class="font-bold text-error">Sisa Rp 150.000</span>
+</div>
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 py-1 rounded bg-amber-600 text-white font-label-sm text-label-sm font-semibold hover:bg-amber-700 transition-colors text-center" onclick="bukaModalPelunasan('Liga Alumni UI', 150000)" type="button">
+                Pelunasan Kasir
+              </button>
+<button class="p-1 rounded bg-amber-200 text-amber-900 hover:bg-amber-300 transition-colors" onclick="kirimWhatsAppDirect('0818-7711-22', 'Liga Alumni UI')" title="Ingatkan Sisa DP" type="button">
+<span class="material-symbols-outlined text-base">chat</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Fast Walk-in / Telepon Reservation Modal (Backdrop + Card) -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/50 backdrop-blur-sm hidden flex items-center justify-center p-space-md" id="bookingModal">
+<div class="bg-surface-container-lowest rounded-xl shadow-xl w-full max-w-lg overflow-hidden flex flex-col animate-in fade-in zoom-in duration-150">
+<!-- Modal Header -->
+<div class="bg-surface-container-low p-space-md flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-base">sports_soccer</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">Reservasi Cepat Operator</span>
+<span class="font-label-sm text-label-sm text-secondary">Walk-in, WhatsApp, atau Telepon Masuk</span>
+</div>
+</div>
+<button class="p-1 rounded-lg text-secondary hover:bg-surface-container hover:text-on-surface" onclick="tutupModalBooking()" type="button">
+<span class="material-symbols-outlined text-xl">close</span>
+</button>
+</div>
+<!-- Modal Body -->
+<form class="p-space-lg flex flex-col gap-space-md" id="fastBookingForm" onsubmit="simpanReservasi(event)">
+<!-- Court & Time Slot Summary Display -->
+<div class="grid grid-cols-2 gap-space-sm bg-surface-container-low p-space-sm rounded-lg">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary">Lapangan Terpilih:</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface" id="modalCourtName">Lapangan 1 (Vinyl)</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary">Waktu Sewa:</span>
+<span class="font-label-lg text-label-lg font-bold text-primary" id="modalSlotTime">07:00 - 08:00 WIB</span>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm font-semibold text-on-surface">Nama Tim / Komunitas</label>
+<input class="px-space-sm py-2 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary" id="modalTeamName" placeholder="Contoh: Real Andalas FC" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm font-semibold text-on-surface">Nama PIC / Penyewa</label>
+<input class="px-space-sm py-2 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary" id="modalPicName" placeholder="Contoh: Bpk. Gunawan" required="" type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm font-semibold text-on-surface">No. WhatsApp PIC</label>
+<input class="px-space-sm py-2 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary" id="modalPicPhone" placeholder="0812-xxxx-xxxx" required="" type="tel"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm font-semibold text-on-surface">Durasi Bermain</label>
+<select class="px-space-sm py-2 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary">
+<option value="1">1 Jam (Standar)</option>
+<option value="2">2 Jam (Sparring)</option>
+<option value="3">3 Jam (Mini Turnamen)</option>
+</select>
+</div>
+</div>
+<!-- Add-ons Selection -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm font-semibold text-on-surface">Tambahan Layanan (Opsional)</label>
+<div class="grid grid-cols-3 gap-space-xs font-label-sm text-label-sm">
+<label class="flex items-center gap-1.5 p-2 rounded bg-surface-container-low cursor-pointer">
+<input class="accent-primary rounded" type="checkbox"/>
+<span>Wasit (+50k)</span>
+</label>
+<label class="flex items-center gap-1.5 p-2 rounded bg-surface-container-low cursor-pointer">
+<input class="accent-primary rounded" type="checkbox"/>
+<span>1 Lusin Rompi (+25k)</span>
+</label>
+<label class="flex items-center gap-1.5 p-2 rounded bg-surface-container-low cursor-pointer">
+<input class="accent-primary rounded" type="checkbox"/>
+<span>Air Galon (+20k)</span>
+</label>
+</div>
+</div>
+<!-- Payment Method -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm font-semibold text-on-surface">Status Pembayaran</label>
+<div class="grid grid-cols-3 gap-2">
+<label class="p-2 rounded-lg bg-surface-container-low flex flex-col text-center cursor-pointer hover:bg-surface-container">
+<input checked="" class="accent-primary mb-1 mx-auto" name="payType" type="radio" value="lunas"/>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">Lunas Tunai/QRIS</span>
+<span class="font-body-sm text-body-sm text-[10px] text-secondary">100% Pembayaran</span>
+</label>
+<label class="p-2 rounded-lg bg-surface-container-low flex flex-col text-center cursor-pointer hover:bg-surface-container">
+<input class="accent-primary mb-1 mx-auto" name="payType" type="radio" value="dp"/>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">DP 50%</span>
+<span class="font-body-sm text-body-sm text-[10px] text-secondary">Pelunasan di Lokasi</span>
+</label>
+<label class="p-2 rounded-lg bg-surface-container-low flex flex-col text-center cursor-pointer hover:bg-surface-container">
+<input class="accent-primary mb-1 mx-auto" name="payType" type="radio" value="pending"/>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">Hold / Pending</span>
+<span class="font-body-sm text-body-sm text-[10px] text-secondary">Batas 30 Menit</span>
+</label>
+</div>
+</div>
+<!-- Pricing Summary -->
+<div class="pt-2 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary">Total Tagihan:</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary" id="modalPriceSummary">Rp 175.000</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-2 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors" onclick="tutupModalBooking()" type="button">
+              Batal
+            </button>
+<button class="px-space-lg py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md font-bold hover:bg-primary-container hover:text-on-primary-container transition-colors shadow-sm" type="submit">
+              Konfirmasi &amp; Simpan
+            </button>
+</div>
+</div>
+</form>
+</div>
+</div>
+<!-- Detail Booking View Drawer / Modal -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/50 backdrop-blur-sm hidden flex items-center justify-center p-space-md" id="detailModal">
+<div class="bg-surface-container-lowest rounded-xl shadow-xl w-full max-w-md overflow-hidden flex flex-col animate-in fade-in zoom-in duration-150">
+<div class="bg-inverse-surface text-inverse-on-surface p-space-md flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary-fixed">verified</span>
+<div>
+<span class="font-headline-sm text-headline-sm font-bold block" id="dtBookingId">BK-2410-101</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed">Detail Reservasi Operasional</span>
+</div>
+</div>
+<button class="p-1 rounded-lg text-secondary-fixed hover:bg-inverse-surface/80 hover:text-inverse-on-surface" onclick="tutupModalDetail()" type="button">
+<span class="material-symbols-outlined text-xl">close</span>
+</button>
+</div>
+<div class="p-space-lg flex flex-col gap-space-md">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold">Penyewa &amp; Tim</span>
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface" id="dtTeamName">Komunitas Futsal ITB</span>
+<span class="font-body-sm text-body-sm text-secondary" id="dtPicPhone">Dimas Prasetyo (0812-7721-001)</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm bg-surface-container-low p-space-sm rounded-lg">
+<div>
+<span class="font-label-sm text-label-sm text-secondary block">Lapangan</span>
+<span class="font-label-md text-label-md font-bold text-on-surface" id="dtCourt">Lap 1 (Vinyl)</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-secondary block">Jadwal Main</span>
+<span class="font-label-md text-label-md font-bold text-primary" id="dtSlot">09:00 - 11:00</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-sm bg-surface-container-low p-space-sm rounded-lg">
+<div>
+<span class="font-label-sm text-label-sm text-secondary block">Status Transaksi</span>
+<span class="font-label-md text-label-md font-bold text-primary" id="dtPaymentStatus">Lunas QRIS</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-secondary block">Total / Sisa</span>
+<span class="font-label-md text-label-md font-bold text-on-surface" id="dtAmount">Rp 350.000</span>
+</div>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-secondary block">Dicatat Oleh:</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface" id="dtOperator">Auto Online Portal</span>
+</div>
+<!-- Action Quick-Bar inside Detail -->
+<div class="flex items-center gap-space-xs pt-2">
+<button class="flex-1 py-2 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md font-semibold hover:bg-surface-container-high transition-colors flex items-center justify-center gap-1" onclick="cetakStruk()" type="button">
+<span class="material-symbols-outlined text-base">receipt_long</span>
+<span>Cetak Struk</span>
+</button>
+<button class="px-space-md py-2 rounded-lg bg-error-container text-on-error-container font-label-md text-label-md font-bold hover:bg-error hover:text-on-error transition-colors flex items-center justify-center gap-1" onclick="batalBooking()" type="button">
+<span class="material-symbols-outlined text-base">cancel</span>
+<span>Reschedule / Batal</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Notification Banner / Floating Toast Notification -->
+<div class="fixed bottom-6 right-6 z-50 bg-inverse-surface text-inverse-on-surface px-space-md py-space-sm rounded-xl shadow-xl flex items-center gap-space-sm transition-all duration-300 transform translate-y-24 opacity-0 pointer-events-none" id="toastNotification">
+<span class="material-symbols-outlined text-primary-fixed" id="toastIcon">check_circle</span>
+<span class="font-label-md text-label-md" id="toastMessage">Pemberitahuan berhasil diproses.</span>
+</div>
+</div>
+<!-- Client-side Interactive Logic -->
+<script>
+  // Simple State Management
+  let activeCourtFilter = 'all';
+
+  function showToast(message, isError = false) {
+    const toast = document.getElementById('toastNotification');
+    const toastMessage = document.getElementById('toastMessage');
+    const toastIcon = document.getElementById('toastIcon');
+
+    toastMessage.textContent = message;
+    toastIcon.textContent = isError ? 'error' : 'check_circle';
+    toastIcon.className = isError ? 'material-symbols-outlined text-error' : 'material-symbols-outlined text-primary-fixed';
+
+    toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+    toast.classList.add('translate-y-0', 'opacity-100');
+
+    setTimeout(() => {
+      toast.classList.remove('translate-y-0', 'opacity-100');
+      toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+    }, 3200);
+  }
+
+  function bukaModalBooking(lapangan, jam, harga) {
+    document.getElementById('modalCourtName').textContent = lapangan;
+    document.getElementById('modalSlotTime').textContent = jam + ' WIB';
+    document.getElementById('modalPriceSummary').textContent = 'Rp ' + Number(harga).toLocaleString('id-ID');
+    document.getElementById('bookingModal').classList.remove('hidden');
+  }
+
+  function tutupModalBooking() {
+    document.getElementById('bookingModal').classList.add('hidden');
+    document.getElementById('fastBookingForm').reset();
+  }
+
+  function simpanReservasi(e) {
+    e.preventDefault();
+    const team = document.getElementById('modalTeamName').value;
+    tutupModalBooking();
+    showToast(`Sukses! Booking "${team}" berhasil didaftarkan ke jadwal.`);
+  }
+
+  function tampilDetailBooking(id, team, pic, court, slot, payment, amount, operator) {
+    document.getElementById('dtBookingId').textContent = id;
+    document.getElementById('dtTeamName').textContent = team;
+    document.getElementById('dtPicPhone').textContent = pic;
+    document.getElementById('dtCourt').textContent = court;
+    document.getElementById('dtSlot').textContent = slot;
+    document.getElementById('dtPaymentStatus').textContent = payment;
+    document.getElementById('dtAmount').textContent = amount;
+    document.getElementById('dtOperator').textContent = operator;
+    document.getElementById('detailModal').classList.remove('hidden');
+  }
+
+  function tutupModalDetail() {
+    document.getElementById('detailModal').classList.add('hidden');
+  }
+
+  function bukaModalCheckIn(team, court, pic) {
+    showToast(`Check-in Berhasil untuk ${team} (${court}). Kunci loker disiapkan.`);
+  }
+
+  function bukaModalPelunasan(team, sisa) {
+    showToast(`Buka kasir pelunasan untuk ${team}: Rp ${Number(sisa).toLocaleString('id-ID')}`);
+  }
+
+  function kirimWhatsAppDirect(phone, team) {
+    showToast(`Membuka WhatsApp Web untuk PIC ${team} (${phone})...`);
+  }
+
+  function kirimReminderMasal() {
+    showToast("Mengirim 6 pesan pengingat WhatsApp ke PIC tim yang bermain hari ini...");
+  }
+
+  function cetakStruk() {
+    tutupModalDetail();
+    showToast("Mencetak struk kasir thermal...");
+  }
+
+  function batalBooking() {
+    tutupModalDetail();
+    showToast("Opsi reschedule/pembatalan telah dibuka ke modul kasir.");
+  }
+
+  // Keyboard shortcut F2 to trigger fast booking
+  window.addEventListener('keydown', function(e) {
+    if (e.key === 'F2') {
+      e.preventDefault();
+      bukaModalBooking('Lapangan 1 (Vinyl)', 'Slot Terpilih', 175000);
+    }
+  });
+
+  // Attach button triggers
+  document.getElementById('openQuickBookingBtn').addEventListener('click', function() {
+    bukaModalBooking('Lapangan 1 (Vinyl)', 'Pilih Slot Jam', 175000);
+  });
+
+  // Filter Buttons Interaction
+  const courtFilterButtons = document.querySelectorAll('.court-filter-btn');
+  courtFilterButtons.forEach(btn => {
+    btn.addEventListener('click', function() {
+      courtFilterButtons.forEach(b => {
+        b.className = 'court-filter-btn px-space-sm py-1.5 rounded-lg font-label-sm text-label-sm bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors';
+      });
+      this.className = 'court-filter-btn px-space-sm py-1.5 rounded-lg font-label-sm text-label-sm bg-inverse-surface text-inverse-on-surface font-semibold';
+      const court = this.getAttribute('data-court');
+      showToast(court === 'all' ? "Menampilkan semua lapangan (4)" : `Memfilter tampilan untuk Lapangan ${court}`);
+    });
+  });
+
+  // Date Navigation Quick Jump
+  document.getElementById('btnToday').addEventListener('click', () => {
+    document.getElementById('currentDateDisplay').textContent = 'Kamis, 24 Oktober 2024';
+    showToast("Kembali ke jadwal hari ini.");
+  });
+
+  document.getElementById('btnPrevDay').addEventListener('click', () => {
+    document.getElementById('currentDateDisplay').textContent = 'Rabu, 23 Oktober 2024';
+    showToast("Memuat arsip jadwal 23 Oktober 2024");
+  });
+
+  document.getElementById('btnNextDay').addEventListener('click', () => {
+    document.getElementById('currentDateDisplay').textContent = 'Jumat, 25 Oktober 2024';
+    showToast("Memuat jadwal reservasi 25 Oktober 2024");
+  });
+</script></main></div></body></html>

@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"secondary":"#565e74","inverse-surface":"#213145","primary-fixed":"#6ffbbe","error-container":"#ffdad6","on-primary-fixed-variant":"#005236","outline":"#6c7a71","on-tertiary-fixed":"#102000","surface-container":"#e5eeff","on-tertiary":"#ffffff","on-secondary-fixed":"#131b2e","primary-container":"#10b981","on-error-container":"#93000a","secondary-fixed":"#dae2fd","tertiary-container":"#72b400","on-primary-fixed":"#002113","on-tertiary-fixed-variant":"#304f00","on-primary-container":"#00422b","on-primary":"#ffffff","surface":"#f8f9ff","secondary-container":"#dae2fd","error":"#ba1a1a","surface-tint":"#006c49","on-surface":"#0b1c30","secondary-fixed-dim":"#bec6e0","surface-container-highest":"#d3e4fe","background":"#f8f9ff","on-secondary-fixed-variant":"#3f465c","surface-variant":"#d3e4fe","on-secondary-container":"#5c647a","primary-fixed-dim":"#4edea3","tertiary-fixed":"#acf847","on-error":"#ffffff","surface-container-high":"#dce9ff","surface-bright":"#f8f9ff","inverse-on-surface":"#eaf1ff","primary":"#006c49","outline-variant":"#bbcabf","surface-container-lowest":"#ffffff","inverse-primary":"#4edea3","surface-container-low":"#eff4ff","on-tertiary-container":"#254000","on-secondary":"#ffffff","surface-dim":"#cbdbf5","on-background":"#0b1c30","tertiary":"#416900","tertiary-fixed-dim":"#91db2a","on-surface-variant":"#3c4a42"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"margin":"2rem","gutter-mobile":"0.75rem","space-lg":"1.5rem","space-xs":"0.25rem","space-xl":"2.5rem","space-sm":"0.5rem","gutter":"1.5rem","margin-mobile":"1rem","space-md":"1rem"},fontFamily:{"label-md":["Inter"],"body-lg":["Inter"],"headline-sm":["Plus Jakarta Sans"],"body-md":["Inter"],"headline-md":["Plus Jakarta Sans"],"display-hero":["Plus Jakarta Sans"],"label-lg":["Inter"],"label-sm":["Inter"],"display-hero-mobile":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"metric-num":["Plus Jakarta Sans"],"body-sm":["Inter"],"headline-lg-mobile":["Plus Jakarta Sans"]},fontSize:{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"26px","letterSpacing":"-0.005em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"700"}],"display-hero":["48px",{"lineHeight":"56px","letterSpacing":"-0.03em","fontWeight":"800"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"700"}],"display-hero-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"800"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"metric-num":["36px",{"lineHeight":"40px","letterSpacing":"-0.03em","fontWeight":"800"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"700"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 w-full max-w-7xl mx-auto px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><img alt="ArenaFutsal Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBSqDnCa_pC-lx3vqXIRFaZm0kQYTwlWByctlMSmWSFCurPxlOGZ0siIn9V6kqz5n37hE_5-oy4BHct49rofOdc543fFGLfsvq33qHEsC5HBfPNOAKg9HZnPbhqLbBFhl2EkyTWpTD_-kl5xm_l3TclXatUcuzr6ObohH2QPatqhUR_uUWNLDNCekhPWiMbHiwhwtyv6o6LTXHMV35-BUGy6zOveWNGZhFGhHXIJV79"/><span class="font-headline-sm text-headline-sm text-on-surface">ArenaFutsal</span><span class="ml-space-xs px-2 py-0.5 rounded bg-secondary-container font-label-sm text-label-sm text-on-secondary-container">Portal Pelanggan</span></div><nav class="hidden md:flex items-center gap-space-md" data-active-classes="bg-primary-container text-on-primary-container font-label-lg rounded-lg"><a aria-current="page" class="px-3 py-1.5 transition-colors bg-primary-container text-on-primary-container font-label-lg rounded-lg" data-path="katalog-lapangan-dan-booking-pelanggan" href="#">Katalog Lapangan</a><a class="px-3 py-1.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="riwayat-booking-saya" href="#">Reservasi Saya</a><a class="px-3 py-1.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="bantuan-dan-kontak-arena" href="#">Aturan &amp; Fasilitas</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex items-center gap-1 text-primary hover:bg-surface-container-low hover:text-on-surface px-space-sm py-1.5 rounded-lg font-label-sm text-label-sm transition-colors" data-path="dashboard-operasional" href="#"><span class="material-symbols-outlined text-base">admin_panel_settings</span><span>Mode Admin / Operator</span></a><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary-container" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDO1SBRTDsZ1e-_vmyXFZ9JMPnpZutuWxM6cPkXkOLFa2SvoI3WQs_QJzEISfs7EJQNJwuO0NMUgiIjN9Fmjr_FW6IDcZczmUVhcu9EUzrLCq21CVCrtCIyvUMDQJGlTCLbal2Ho5_BkEtBQMyIPUnHpSCwdySkd3akqy9QIqxt5nh1922AqRRHJuVIsKXotDzhKctK8pNVkIi3DNshkNNH7vFTpC4cW3U7apEvQBU4"/></div></div></header><main class="w-full pt-16 bg-surface"><div class="flex flex-col w-full">
+<!-- Top Subtle Tactical Banner -->
+<div class="w-full bg-surface-container-high py-2 px-margin-mobile md:px-margin">
+<div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-space-sm font-label-sm text-label-sm text-on-surface-variant">
+<div class="flex items-center gap-space-xs">
+<span class="inline-block w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-bold text-on-surface">STATUS LIVE:</span>
+<span>Jadwal ter-update otomatis setiap 15 detik. Slot terpilih diamankan selama 10 menit.</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="inline-flex items-center gap-1 text-primary font-semibold">
+<span class="material-symbols-outlined text-sm">verified_user</span> Reschedule Fleksibel H-1 Gratis
+        </span>
+<span class="hidden sm:inline text-outline-variant">•</span>
+<span class="hidden sm:inline-flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">bolt</span> Konfirmasi Instan via WhatsApp
+        </span>
+</div>
+</div>
+</div>
+<!-- Hero & Fast Search Filter Strip -->
+<section class="relative w-full bg-surface-container-low px-margin-mobile md:px-margin pt-space-lg pb-space-xl overflow-hidden shadow-sm">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg relative z-10">
+<!-- Headline & Subtitle -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="max-w-3xl">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm mb-space-sm uppercase tracking-wider">
+<span class="material-symbols-outlined text-xs">sports_soccer</span>
+            Portal Reservasi Resmi ArenaFutsal
+          </div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            Cari &amp; Booking Lapangan Futsal Favoritmu Tanpa Ribet
+          </h1>
+<p class="font-body-lg text-body-lg text-secondary mt-1 max-w-2xl">
+            Pilih jenis lantai standar turnamen, tentukan jam tanding, bayar DP 50% atau lunas via QRIS otomatis. E-tiket &amp; barcode akses terbit instan.
+          </p>
+</div>
+<!-- Metric micro-badges -->
+<div class="flex items-center gap-3">
+<div class="bg-surface-container-lowest px-4 py-2.5 rounded-xl shadow-sm text-center">
+<div class="font-metric-num text-headline-sm text-primary">3</div>
+<div class="font-label-sm text-label-sm text-secondary">Lapangan Utama</div>
+</div>
+<div class="bg-surface-container-lowest px-4 py-2.5 rounded-xl shadow-sm text-center">
+<div class="font-metric-num text-headline-sm text-tertiary">100%</div>
+<div class="font-label-sm text-label-sm text-secondary">Standar FIFA</div>
+</div>
+</div>
+</div>
+<!-- Quick Filter Bar -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col lg:flex-row gap-space-md items-stretch lg:items-center justify-between">
+<!-- Date Selector Pills -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-sm text-label-sm text-secondary uppercase">Pilih Tanggal Main</label>
+<div class="flex items-center gap-2 flex-wrap" id="dateFilterGroup">
+<button class="date-pill px-4 py-2 rounded-lg font-label-md text-label-md transition-colors bg-primary text-on-primary shadow-sm" data-date="2025-05-24" type="button">
+              Hari Ini (Sab, 24 Mei)
+            </button>
+<button class="date-pill px-4 py-2 rounded-lg font-label-md text-label-md transition-colors bg-surface-container text-on-surface hover:bg-surface-container-high" data-date="2025-05-25" type="button">
+              Besok (Min, 25 Mei)
+            </button>
+<button class="date-pill px-4 py-2 rounded-lg font-label-md text-label-md transition-colors bg-surface-container text-on-surface hover:bg-surface-container-high" data-date="2025-05-26" type="button">
+              Senin (26 Mei)
+            </button>
+<div class="relative inline-flex items-center">
+<span class="material-symbols-outlined absolute left-2.5 text-secondary text-base pointer-events-none">calendar_month</span>
+<input class="pl-8 pr-3 py-2 bg-surface-container rounded-lg font-label-md text-label-md text-on-surface focus:outline-none focus:bg-surface-container-highest cursor-pointer" type="date" value="2025-05-24"/>
+</div>
+</div>
+</div>
+<!-- Floor Material Filter -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-sm text-label-sm text-secondary uppercase">Jenis Lapangan</label>
+<div class="flex items-center gap-1.5 flex-wrap" id="courtTypeGroup">
+<button class="type-pill px-3 py-2 rounded-lg font-label-md text-label-md transition-colors bg-primary-container text-on-primary-container font-semibold" data-type="all" type="button">
+              Semua Jenis
+            </button>
+<button class="type-pill px-3 py-2 rounded-lg font-label-md text-label-md transition-colors bg-surface-container-low text-on-surface-variant hover:bg-surface-container" data-type="vinyl" type="button">
+              Vinyl Pro (2)
+            </button>
+<button class="type-pill px-3 py-2 rounded-lg font-label-md text-label-md transition-colors bg-surface-container-low text-on-surface-variant hover:bg-surface-container" data-type="rumput" type="button">
+              Rumput Sintetis (1)
+            </button>
+<button class="type-pill px-3 py-2 rounded-lg font-label-md text-label-md transition-colors bg-surface-container-low text-on-surface-variant hover:bg-surface-container" data-type="interlock" type="button">
+              Interlock Modular (1)
+            </button>
+</div>
+</div>
+<!-- Time of Day Filter -->
+<div class="flex flex-col gap-1.5 min-w-[140px]">
+<label class="font-label-sm text-label-sm text-secondary uppercase">Rentang Waktu</label>
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container px-3 py-2 pr-8 rounded-lg font-label-md text-label-md text-on-surface focus:outline-none cursor-pointer">
+<option value="all">Sepanjang Hari (08-24)</option>
+<option value="pagi">Pagi (08:00 - 12:00)</option>
+<option value="siang">Siang (12:00 - 17:00)</option>
+<option selected="" value="malam">Malam Prime (18:00 - 23:00)</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-2.5 text-secondary pointer-events-none text-base">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Booking Workspace Layout (12-Col System) -->
+<div class="w-full max-w-7xl mx-auto px-margin-mobile md:px-margin py-space-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Left Column: Court Listings & Interactive Grid Matrix (8 Cols) -->
+<div class="lg:col-span-8 flex flex-col gap-space-xl">
+<!-- Legend Bar -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm bg-surface-container-lowest p-space-sm px-space-md rounded-xl shadow-sm">
+<div class="flex items-center gap-1.5 font-label-md text-label-md text-on-surface font-semibold">
+<span class="material-symbols-outlined text-primary text-base">touch_app</span>
+<span>Petunjuk Pemilihan Slot Jam:</span>
+</div>
+<div class="flex items-center gap-4 flex-wrap font-label-sm text-label-sm text-secondary">
+<div class="flex items-center gap-1.5">
+<span class="w-3.5 h-3.5 rounded bg-surface-container-lowest shadow-sm"></span>
+<span>Tersedia (Klik Jam)</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3.5 h-3.5 rounded bg-primary-container"></span>
+<span class="text-on-surface font-semibold">Dipilih</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3.5 h-3.5 rounded bg-surface-container-highest opacity-70"></span>
+<span>Terisi / Match</span>
+</div>
+</div>
+</div>
+<!-- Court Card 1: Lapangan 1 (Vinyl Pro Arena) - ACTIVE SELECTION -->
+<div class="court-card bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="grid grid-cols-1 md:grid-cols-12">
+<!-- Court Image Gallery Cover -->
+<div class="md:col-span-5 relative h-56 md:h-full min-h-[220px]">
+<img class="w-full h-full object-cover" data-alt="Modern indoor futsal arena pitch with pristine royal blue and terracotta vinyl surface, crisp white boundary lines, high-intensity overhead stadium LED illumination, modern goals with neon green nets, bleachers on the sideline, clean polished architectural perspective." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7yWu7-200imX_6kjTB_e15F9W_xS8XnhzzNTJhAvgd1rymgcyMuaJVkm4akK8EnEKEt7PPCf3ImAJF07Lnk_r1kfB60R1vXnh_IDC5LMs-9xewV05Cznt0P8WXqcFH841J53nVaCW1z48FKMXQf4MD5CYCLPJtDIL22yrPf9hgrsw9ekcgiS0Sm9sDl3f5ub8fOUzyNVGlc9zYfRgAb4bJ6mR3irT397HnlD4F8eh"/>
+<div class="absolute top-3 left-3 flex flex-col gap-1">
+<span class="px-2.5 py-1 rounded-full bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-wide flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-xs">star</span> Paling Populer
+                </span>
+<span class="px-2.5 py-0.5 rounded-full bg-inverse-surface/80 backdrop-blur-sm text-inverse-on-surface font-label-sm text-label-sm">
+                  Vinyl Taraflex 7.5mm
+                </span>
+</div>
+<div class="absolute bottom-3 right-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-lg text-on-surface font-label-sm text-label-sm shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-amber-500 text-sm">star</span>
+<span class="font-bold">4.9</span>
+<span class="text-secondary">(128 Ulasan)</span>
+</div>
+</div>
+<!-- Court Info & Facility Badges -->
+<div class="md:col-span-7 p-space-md md:p-space-lg flex flex-col justify-between gap-space-md">
+<div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Lapangan 1 - Vinyl Pro Grand Arena</h2>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">Ukuran resmi FIFA 26m x 16m • Daya serap getaran tinggi &amp; ramah sendi lutut</p>
+</div>
+<div class="text-right shrink-0">
+<div class="font-headline-sm text-headline-sm text-primary font-bold">Rp 250.000</div>
+<div class="font-label-sm text-label-sm text-secondary">/ jam malam</div>
+</div>
+</div>
+<!-- Facilities Badges Grid -->
+<div class="mt-space-sm flex flex-wrap gap-1.5">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface">
+<span class="material-symbols-outlined text-xs text-primary">shower</span> Shower Air Panas
+                  </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface">
+<span class="material-symbols-outlined text-xs text-primary">lock</span> Locker Room
+                  </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface">
+<span class="material-symbols-outlined text-xs text-primary">stadium</span> Tribun 100 Kursi
+                  </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface">
+<span class="material-symbols-outlined text-xs text-primary">wifi</span> WiFi 100 Mbps
+                  </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface font-semibold">
+<span class="material-symbols-outlined text-xs text-tertiary">water_drop</span> Free 1 Galon Mineral
+                  </span>
+</div>
+</div>
+<!-- Schedule Grid Header -->
+<div class="flex items-center justify-between text-secondary font-label-sm text-label-sm pt-2">
+<span>Jadwal Main (Sabtu, 24 Mei 2025)</span>
+<span class="text-primary font-semibold">Pilih 1 atau beberapa jam berurutan</span>
+</div>
+</div>
+</div>
+<!-- Time-Slot Grid Matrix (Lapangan 1) -->
+<div class="bg-surface-container-low p-space-md">
+<div class="grid grid-cols-4 sm:grid-cols-8 gap-2">
+<!-- 08:00 - 16:00 (Muted Day Slots) -->
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                08:00
+                <span class="block text-[10px] uppercase font-normal">Booked</span>
+</button>
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                09:00
+                <span class="block text-[10px] uppercase font-normal">Booked</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                10:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 180k</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                11:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 180k</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                13:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 200k</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                14:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 200k</span>
+</button>
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                15:00
+                <span class="block text-[10px] uppercase font-normal">Liga Remaja</span>
+</button>
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                16:00
+                <span class="block text-[10px] uppercase font-normal">Liga Remaja</span>
+</button>
+<!-- 17:00 - 23:00 (Prime Evening Slots) -->
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                17:00
+                <span class="block text-[10px] uppercase font-normal">FC Bintang</span>
+</button>
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                18:00
+                <span class="block text-[10px] uppercase font-normal">Garuda FC</span>
+</button>
+<!-- SELECTED SLOTS (19:00 - 21:00) -->
+<button class="slot-btn p-2 rounded bg-primary-container text-on-primary-container font-label-sm text-label-sm text-center shadow-md font-bold ring-2 ring-primary">
+                19:00
+                <span class="block text-[10px] uppercase tracking-wider font-extrabold">Terpilih</span>
+</button>
+<button class="slot-btn p-2 rounded bg-primary-container text-on-primary-container font-label-sm text-label-sm text-center shadow-md font-bold ring-2 ring-primary">
+                20:00
+                <span class="block text-[10px] uppercase tracking-wider font-extrabold">Terpilih</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                21:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 250k</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                22:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 220k</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                23:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 200k</span>
+</button>
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                24:00
+                <span class="block text-[10px] uppercase font-normal">Tutup</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Court Card 2: Lapangan 2 (Sintetis Monofilament) -->
+<div class="court-card bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="grid grid-cols-1 md:grid-cols-12">
+<div class="md:col-span-5 relative h-56 md:h-full min-h-[220px]">
+<img class="w-full h-full object-cover" data-alt="Indoor synthetic grass futsal field with lush green monofilament turf, white soccer pitch line markings, durable black rubber infill evenly spread, heavy-duty nylon perimeter netting, high ceiling sports warehouse with industrial aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXsWtPkGT8O6_lCaTU3Jl8xcodGyQSWnD_iOuzOa6dZ5_vROcOio2xyn74TyCMXMsxQhboxZ2EgW_zGIIvqVx8Da0jmH5DlnhFis2S5eVuPPvi393lak6ROXFw3MsS4LI0MscLSOaT6VJMIRNegHCRiaNhFwHoQRN84tgo2JdqJqH52hEvL08QkOf6_aFtUKyP58a0kWs8BTShgPjbJ4rSscsJRgZWOPGd4vs_H0q5"/>
+<div class="absolute top-3 left-3 flex flex-col gap-1">
+<span class="px-2.5 py-0.5 rounded-full bg-inverse-surface/80 backdrop-blur-sm text-inverse-on-surface font-label-sm text-label-sm">
+                  Rumput Sintetis 50mm
+                </span>
+</div>
+<div class="absolute bottom-3 right-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-lg text-on-surface font-label-sm text-label-sm shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-amber-500 text-sm">star</span>
+<span class="font-bold">4.8</span>
+<span class="text-secondary">(94 Ulasan)</span>
+</div>
+</div>
+<div class="md:col-span-7 p-space-md md:p-space-lg flex flex-col justify-between gap-space-md">
+<div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Lapangan 2 - Rumput Sintetis Diamond</h2>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">Rumput monofilament halus &amp; empuk dengan rubber infill bebas bau</p>
+</div>
+<div class="text-right shrink-0">
+<div class="font-headline-sm text-headline-sm text-primary font-bold">Rp 230.000</div>
+<div class="font-label-sm text-label-sm text-secondary">/ jam malam</div>
+</div>
+</div>
+<div class="mt-space-sm flex flex-wrap gap-1.5">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface">
+<span class="material-symbols-outlined text-xs text-primary">shower</span> Shower Air Panas
+                  </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface">
+<span class="material-symbols-outlined text-xs text-primary">local_parking</span> Parkir Mobil Luas
+                  </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface">
+<span class="material-symbols-outlined text-xs text-primary">restaurant</span> Kantin &amp; Isotonik
+                  </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface font-semibold">
+<span class="material-symbols-outlined text-xs text-tertiary">water_drop</span> Free 1 Galon Mineral
+                  </span>
+</div>
+</div>
+<div class="flex items-center justify-between text-secondary font-label-sm text-label-sm pt-2">
+<span>Jadwal Main (Sabtu, 24 Mei 2025)</span>
+<span class="text-primary font-semibold">Klik slot untuk ganti lapangan</span>
+</div>
+</div>
+</div>
+<!-- Time-Slot Grid Matrix (Lapangan 2) -->
+<div class="bg-surface-container-low p-space-md">
+<div class="grid grid-cols-4 sm:grid-cols-8 gap-2">
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                08:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 160k</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                09:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 160k</span>
+</button>
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                10:00
+                <span class="block text-[10px] uppercase font-normal">Komunitas</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                11:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 160k</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                13:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 180k</span>
+</button>
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                14:00
+                <span class="block text-[10px] uppercase font-normal">Sparing</span>
+</button>
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                15:00
+                <span class="block text-[10px] uppercase font-normal">Sparing</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                16:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 200k</span>
+</button>
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                17:00
+                <span class="block text-[10px] uppercase font-normal">Booked</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                18:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 230k</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                19:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 230k</span>
+</button>
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                20:00
+                <span class="block text-[10px] uppercase font-normal">Klub Mandiri</span>
+</button>
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                21:00
+                <span class="block text-[10px] uppercase font-normal">Klub Mandiri</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                22:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 200k</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                23:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 180k</span>
+</button>
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                24:00
+                <span class="block text-[10px] uppercase font-normal">Tutup</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Court Card 3: Lapangan 3 (Interlock Polypropylene) -->
+<div class="court-card bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="grid grid-cols-1 md:grid-cols-12">
+<div class="md:col-span-5 relative h-56 md:h-full min-h-[220px]">
+<img class="w-full h-full object-cover" data-alt="Indoor futsal court with bright vibrant blue and vibrant green interlocking modular plastic tiles, crisp white boundary lines, professional electronic scoreboard on wall, stadium seating, wide angle sports venue architecture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQyurQtu7rphdgovurWMTn02fpsYMIC5hKDwyqt34yRa6BTbFymsUwYKznC-9RB_hlXixx8hzPCzWqOmSKBYH7sxCplbgluVrCp6igCqZwmQHi58_fNGDzwAOk0BvSsL8PpTnaE_mLUgqAumxzq-E1yl6fBYBpO-Oak-4RTvSO4zhXiXpF2Xe7hqZEm-5JlwEQ5n_oEkj-H9L2LYNnOK1xrSZoKVZcCg5RonJf7q_D"/>
+<div class="absolute top-3 left-3 flex flex-col gap-1">
+<span class="px-2.5 py-0.5 rounded-full bg-inverse-surface/80 backdrop-blur-sm text-inverse-on-surface font-label-sm text-label-sm">
+                  Interlock Polypropylene
+                </span>
+</div>
+<div class="absolute bottom-3 right-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-lg text-on-surface font-label-sm text-label-sm shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-amber-500 text-sm">star</span>
+<span class="font-bold">4.7</span>
+<span class="text-secondary">(76 Ulasan)</span>
+</div>
+</div>
+<div class="md:col-span-7 p-space-md md:p-space-lg flex flex-col justify-between gap-space-md">
+<div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Lapangan 3 - Interlock Tactical Arena</h2>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">Ubin interlock elastis berstandar kejuaraan futsal nasional</p>
+</div>
+<div class="text-right shrink-0">
+<div class="font-headline-sm text-headline-sm text-primary font-bold">Rp 220.000</div>
+<div class="font-label-sm text-label-sm text-secondary">/ jam malam</div>
+</div>
+</div>
+<div class="mt-space-sm flex flex-wrap gap-1.5">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface">
+<span class="material-symbols-outlined text-xs text-primary">scoreboard</span> Papan Skor Digital
+                  </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface">
+<span class="material-symbols-outlined text-xs text-primary">videocam</span> Free Rekaman Gol (CCTV)
+                  </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface">
+<span class="material-symbols-outlined text-xs text-primary">wifi</span> WiFi Cepat
+                  </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface font-semibold">
+<span class="material-symbols-outlined text-xs text-tertiary">water_drop</span> Free 1 Galon Mineral
+                  </span>
+</div>
+</div>
+<div class="flex items-center justify-between text-secondary font-label-sm text-label-sm pt-2">
+<span>Jadwal Main (Sabtu, 24 Mei 2025)</span>
+<span class="text-primary font-semibold">Slot sore masih banyak tersedia</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md">
+<div class="grid grid-cols-4 sm:grid-cols-8 gap-2">
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                08:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 150k</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                09:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 150k</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                10:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 150k</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                11:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 150k</span>
+</button>
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                13:00
+                <span class="block text-[10px] uppercase font-normal">Turnamen</span>
+</button>
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                14:00
+                <span class="block text-[10px] uppercase font-normal">Turnamen</span>
+</button>
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                15:00
+                <span class="block text-[10px] uppercase font-normal">Turnamen</span>
+</button>
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                16:00
+                <span class="block text-[10px] uppercase font-normal">Turnamen</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                17:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 180k</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                18:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 220k</span>
+</button>
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                19:00
+                <span class="block text-[10px] uppercase font-normal">Booked</span>
+</button>
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                20:00
+                <span class="block text-[10px] uppercase font-normal">Booked</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                21:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 220k</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                22:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 190k</span>
+</button>
+<button class="slot-btn p-2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-sm hover:bg-surface-container transition-all">
+                23:00
+                <span class="block text-[10px] text-primary font-semibold">Rp 170k</span>
+</button>
+<button class="p-2 rounded bg-surface-container-highest/60 text-secondary/60 font-label-sm text-label-sm text-center cursor-not-allowed" disabled="">
+                24:00
+                <span class="block text-[10px] uppercase font-normal">Tutup</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Customer Trust, FAQ & Cancellation Assurance Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm">
+<div class="flex items-center gap-2 mb-space-md">
+<span class="material-symbols-outlined text-primary text-2xl">verified</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Jaminan Booking ArenaFutsal</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-1.5">
+<div class="flex items-center gap-2 text-primary font-label-md text-label-md font-bold">
+<span class="material-symbols-outlined text-base">event_repeat</span>
+<span>Reschedule Gratis H-1</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+                Lawan tanding berhalangan? Ubah jadwal booking ke tanggal atau jam lain tanpa biaya tambahan maksimal 24 jam sebelum kickoff.
+              </p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-1.5">
+<div class="flex items-center gap-2 text-primary font-label-md text-label-md font-bold">
+<span class="material-symbols-outlined text-base">security</span>
+<span>Slot Terkunci Otomatis</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+                Sistem database real-time memastikan slot Anda tidak akan terkena double-booking dengan pihak manapun.
+              </p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-1.5">
+<div class="flex items-center gap-2 text-primary font-label-md text-label-md font-bold">
+<span class="material-symbols-outlined text-base">mark_chat_unread</span>
+<span>Tiket WhatsApp Instan</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+                E-invoice dan QR Barcode akses pintu langsung terkirim otomatis ke WhatsApp PIC setelah pembayaran terverifikasi.
+              </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Sticky Booking Summary & Checkout Drawer (4 Cols) -->
+<div class="lg:col-span-4 sticky top-20 flex flex-col gap-space-md">
+<div class="bg-surface-container-lowest rounded-xl shadow-md overflow-hidden">
+<!-- Summary Header -->
+<div class="bg-inverse-surface p-space-md text-inverse-on-surface flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-fixed">receipt_long</span>
+<h2 class="font-headline-sm text-headline-sm font-bold">Ringkasan Reservasi</h2>
+</div>
+<span class="px-2 py-0.5 rounded bg-primary text-on-primary font-label-sm text-label-sm font-bold tracking-wider">
+              2 JAM DIPILIH
+            </span>
+</div>
+<div class="p-space-lg flex flex-col gap-space-md">
+<!-- Pitch Details Overview -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">Lapangan 1 (Vinyl Pro)</span>
+<span class="material-symbols-outlined text-primary text-xl">sports_soccer</span>
+</div>
+<div class="flex flex-col gap-1 font-body-sm text-body-sm text-secondary">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-outline">calendar_today</span>
+<span class="text-on-surface font-medium">Sabtu, 24 Mei 2025</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-outline">schedule</span>
+<span class="text-on-surface font-medium">19:00 - 21:00 WIB (2 Jam Penuh)</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-outline">location_on</span>
+<span class="text-on-surface font-medium">ArenaFutsal Stadium, Court 1</span>
+</div>
+</div>
+</div>
+<!-- Add-on Extras Options -->
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider">Peralatan &amp; Tambahan (Opsional)</label>
+<label class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex items-center gap-2.5">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-0" id="addonBibs" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface">Sewa Rompi Tanding (1 Set / 10 Pcs)</span>
+</div>
+<span class="font-label-md text-label-md text-primary font-bold">+Rp 20.000</span>
+</label>
+<label class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex items-center gap-2.5">
+<input class="w-4 h-4 rounded text-primary focus:ring-0" id="addonBall" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface">Bola Tambahan FIFA Match (1 Buah)</span>
+</div>
+<span class="font-label-md text-label-md text-primary font-bold">+Rp 15.000</span>
+</label>
+</div>
+<!-- Customer Details Form -->
+<div class="flex flex-col gap-space-sm pt-2">
+<label class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider">Data Pemesan (Untuk Tiket WA)</label>
+<div class="flex flex-col gap-2">
+<div>
+<input class="w-full bg-surface-container px-3 py-2 rounded-lg font-body-md text-body-md text-on-surface placeholder:text-secondary focus:outline-none focus:bg-surface-container-highest" id="teamName" placeholder="Nama Tim / Komunitas (Contoh: Garuda FC)" type="text" value="Garuda Muda FC"/>
+</div>
+<div>
+<input class="w-full bg-surface-container px-3 py-2 rounded-lg font-body-md text-body-md text-on-surface placeholder:text-secondary focus:outline-none focus:bg-surface-container-highest" id="picName" placeholder="Nama Lengkap Penanggung Jawab (PIC)" type="text" value="Rizky Pratama"/>
+</div>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none font-label-md text-label-md text-secondary">
+                    +62
+                  </div>
+<input class="w-full bg-surface-container pl-12 pr-3 py-2 rounded-lg font-body-md text-body-md text-on-surface placeholder:text-secondary focus:outline-none focus:bg-surface-container-highest" id="waNumber" placeholder="812-3456-7890 (No WhatsApp)" type="tel" value="81288992020"/>
+</div>
+</div>
+</div>
+<!-- Price Breakdown Calculation -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-2 font-body-md text-body-md">
+<div class="flex justify-between text-secondary">
+<span>Sewa Lapangan 2 Jam (Rp 250k x 2)</span>
+<span class="text-on-surface font-semibold">Rp 500.000</span>
+</div>
+<div class="flex justify-between text-secondary">
+<span>Sewa Rompi (1 Set)</span>
+<span class="text-on-surface font-semibold" id="addonCostLabel">Rp 20.000</span>
+</div>
+<div class="flex justify-between text-secondary">
+<span>Air Mineral Galon (Fasilitas)</span>
+<span class="text-primary font-bold uppercase text-label-sm">GRATIS</span>
+</div>
+<div class="flex justify-between text-secondary">
+<span>Biaya Layanan &amp; Pemeliharaan</span>
+<span class="text-primary font-bold uppercase text-label-sm">Rp 0 (FREE)</span>
+</div>
+<div class="h-px bg-outline-variant my-1"></div>
+<div class="flex justify-between font-headline-sm text-headline-sm text-on-surface font-extrabold items-baseline">
+<span>Total Biaya</span>
+<span class="text-primary" id="grandTotalLabel">Rp 520.000</span>
+</div>
+</div>
+<!-- Payment Mode Selection (DP 50% vs FULL) -->
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider">Opsi Pembayaran</label>
+<div class="grid grid-cols-2 gap-2" id="paymentTypeSelection">
+<label class="pay-option flex flex-col p-2.5 rounded-lg bg-surface-container cursor-pointer transition-all hover:bg-surface-container-high has-[:checked]:bg-primary-container has-[:checked]:text-on-primary-container">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm uppercase font-bold">Bayar DP 50%</span>
+<input checked="" class="w-4 h-4 text-primary" name="payType" type="radio" value="dp"/>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold" id="dpAmountLabel">Rp 260.000</span>
+<span class="font-label-sm text-[11px] opacity-80 mt-0.5">Sisa dilunasi di arena</span>
+</label>
+<label class="pay-option flex flex-col p-2.5 rounded-lg bg-surface-container cursor-pointer transition-all hover:bg-surface-container-high has-[:checked]:bg-primary-container has-[:checked]:text-on-primary-container">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm uppercase font-bold">Bayar Lunas</span>
+<input class="w-4 h-4 text-primary" name="payType" type="radio" value="full"/>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold" id="fullAmountLabel">Rp 520.000</span>
+<span class="font-label-sm text-[11px] opacity-80 mt-0.5">Bebas antre kasir</span>
+</label>
+</div>
+</div>
+<!-- Instant Payment Methods Selector -->
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider">Metode Pembayaran Cepat</label>
+<div class="grid grid-cols-3 gap-2">
+<button class="pay-method-btn flex flex-col items-center justify-center p-2.5 rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors ring-2 ring-primary" type="button">
+<span class="material-symbols-outlined text-primary text-xl">qr_code_scanner</span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface mt-1">QRIS Instan</span>
+<span class="font-body-sm text-[10px] text-secondary">GoPay/OVO/BCA</span>
+</button>
+<button class="pay-method-btn flex flex-col items-center justify-center p-2.5 rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-secondary text-xl">account_balance</span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface mt-1">BCA VA</span>
+<span class="font-body-sm text-[10px] text-secondary">Verifikasi 5 dtk</span>
+</button>
+<button class="pay-method-btn flex flex-col items-center justify-center p-2.5 rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-secondary text-xl">account_balance_wallet</span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface mt-1">Mandiri / BRI</span>
+<span class="font-body-sm text-[10px] text-secondary">Virtual Account</span>
+</button>
+</div>
+</div>
+<!-- Primary Call to Action Button -->
+<div class="flex flex-col gap-2 pt-2">
+<button class="w-full py-3.5 px-4 rounded-lg bg-primary hover:bg-on-primary-container text-on-primary font-headline-sm text-headline-sm font-bold shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2 group" id="btnCheckout" type="button">
+<span>Lanjut ke Pembayaran QRIS</span>
+<span class="material-symbols-outlined text-xl group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<div class="flex items-center justify-center gap-1.5 text-center font-label-sm text-label-sm text-secondary">
+<span class="material-symbols-outlined text-base text-primary">verified_user</span>
+<span>Enkripsi 256-bit SSL • Konfirmasi E-Tiket Instan</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Sticky Mini Help Box -->
+<div class="bg-surface-container-high rounded-xl p-space-md flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-primary text-2xl">support_agent</span>
+<div>
+<div class="font-label-md text-label-md text-on-surface font-bold">Butuh Bantuan Booking?</div>
+<div class="font-body-sm text-body-sm text-secondary">Admin siap bantu via WhatsApp (08:00 - 24:00)</div>
+</div>
+</div>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-lowest text-primary font-label-sm text-label-sm font-bold shadow-sm hover:bg-surface transition-colors shrink-0" type="button">
+            Hubungi
+          </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Modal / Slide-over Confirmation (Hidden by default, triggered by CTA) -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/60 backdrop-blur-sm hidden flex items-center justify-center p-margin-mobile" id="checkoutModal">
+<div class="bg-surface-container-lowest rounded-xl max-w-md w-full p-space-lg shadow-2xl flex flex-col gap-space-md animate-in fade-in zoom-in-95 duration-200">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-2xl">qr_code_2</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Pembayaran QRIS Siap</h3>
+</div>
+<button class="p-1 rounded-full hover:bg-surface-container text-secondary" id="closeModal">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl text-center flex flex-col items-center gap-2">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Total yang harus dibayar:</span>
+<span class="font-headline-lg text-headline-lg text-primary font-extrabold" id="modalPayAmount">Rp 260.000</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Uang Muka (DP 50%) • Lapangan 1 (Vinyl Pro)</span>
+</div>
+<!-- QR Visual Mockup -->
+<div class="flex flex-col items-center justify-center p-4 bg-surface-container-lowest rounded-xl shadow-inner border border-surface-container">
+<div class="w-48 h-48 bg-surface-container flex flex-col items-center justify-center rounded-lg p-2 relative overflow-hidden">
+<!-- Tactical Grid QR Aesthetic -->
+<svg class="w-40 h-40 text-on-surface" fill="currentColor" viewbox="0 0 100 100">
+<path d="M0 0h30v30H0zM10 10h10v10H10zM70 0h30v30H70zM80 10h10v10H80zM0 70h30v30H0zM10 80h10v10H10zM40 10h10v10H40zM50 20h10v10H50zM40 40h20v20H40zM70 40h10v10H70zM90 40h10v10H90zM80 60h20v10H80zM40 70h10v20H40zM60 80h10v20H60zM80 80h10v10H80zM90 90h10v10H90z"></path>
+</svg>
+<div class="absolute inset-0 bg-primary/5 pointer-events-none"></div>
+</div>
+<div class="flex items-center gap-2 mt-3 font-label-sm text-label-sm text-secondary">
+<span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+<span>Menunggu pembayaran dalam <strong class="text-on-surface">09:59</strong></span>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<button class="w-full py-3 rounded-lg bg-primary-container text-on-primary-container font-headline-sm text-headline-sm font-bold shadow-sm hover:opacity-95 transition-opacity" id="btnCompleteMock">
+          Simulasikan Pembayaran Berhasil
+        </button>
+<p class="font-body-sm text-[11px] text-center text-secondary">
+          Setelah verifikasi berhasil, tiket barcode resmi otomatis dikirimkan ke WhatsApp <span class="font-semibold text-on-surface">081288992020</span>.
+        </p>
+</div>
+</div>
+</div>
+<!-- Interactive Client-side Script for reactive selection -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Date Pill Selection
+      const datePills = document.querySelectorAll('.date-pill');
+      datePills.forEach(pill => {
+        pill.addEventListener('click', () => {
+          datePills.forEach(p => {
+            p.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+            p.classList.add('bg-surface-container', 'text-on-surface');
+          });
+          pill.classList.remove('bg-surface-container', 'text-on-surface');
+          pill.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+        });
+      });
+
+      // Type Filter Buttons
+      const typePills = document.querySelectorAll('.type-pill');
+      typePills.forEach(pill => {
+        pill.addEventListener('click', () => {
+          typePills.forEach(p => {
+            p.classList.remove('bg-primary-container', 'text-on-primary-container', 'font-semibold');
+            p.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+          });
+          pill.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+          pill.classList.add('bg-primary-container', 'text-on-primary-container', 'font-semibold');
+        });
+      });
+
+      // Add-on Cost Recalculator
+      const addonBibs = document.getElementById('addonBibs');
+      const addonBall = document.getElementById('addonBall');
+      const addonCostLabel = document.getElementById('addonCostLabel');
+      const grandTotalLabel = document.getElementById('grandTotalLabel');
+      const dpAmountLabel = document.getElementById('dpAmountLabel');
+      const fullAmountLabel = document.getElementById('fullAmountLabel');
+      const modalPayAmount = document.getElementById('modalPayAmount');
+
+      const pitchBaseRate = 500000; // 2 Jam x 250k
+
+      function recalculateTotal() {
+        let extras = 0;
+        if (addonBibs && addonBibs.checked) extras += 20000;
+        if (addonBall && addonBall.checked) extras += 15000;
+
+        const total = pitchBaseRate + extras;
+        const dp = Math.round(total / 2);
+
+        if (addonCostLabel) addonCostLabel.textContent = 'Rp ' + extras.toLocaleString('id-ID');
+        if (grandTotalLabel) grandTotalLabel.textContent = 'Rp ' + total.toLocaleString('id-ID');
+        if (fullAmountLabel) fullAmountLabel.textContent = 'Rp ' + total.toLocaleString('id-ID');
+        if (dpAmountLabel) dpAmountLabel.textContent = 'Rp ' + dp.toLocaleString('id-ID');
+
+        const isDpChecked = document.querySelector('input[name="payType"]:checked')?.value === 'dp';
+        if (modalPayAmount) {
+          modalPayAmount.textContent = isDpChecked ? ('Rp ' + dp.toLocaleString('id-ID')) : ('Rp ' + total.toLocaleString('id-ID'));
+        }
+      }
+
+      if (addonBibs) addonBibs.addEventListener('change', recalculateTotal);
+      if (addonBall) addonBall.addEventListener('change', recalculateTotal);
+
+      // Payment Type Radio Switch
+      const payTypeRadios = document.querySelectorAll('input[name="payType"]');
+      payTypeRadios.forEach(radio => {
+        radio.addEventListener('change', recalculateTotal);
+      });
+
+      // Modal Triggers
+      const btnCheckout = document.getElementById('btnCheckout');
+      const checkoutModal = document.getElementById('checkoutModal');
+      const closeModal = document.getElementById('closeModal');
+      const btnCompleteMock = document.getElementById('btnCompleteMock');
+
+      if (btnCheckout && checkoutModal) {
+        btnCheckout.addEventListener('click', () => {
+          recalculateTotal();
+          checkoutModal.classList.remove('hidden');
+        });
+      }
+
+      if (closeModal && checkoutModal) {
+        closeModal.addEventListener('click', () => {
+          checkoutModal.classList.add('hidden');
+        });
+      }
+
+      if (btnCompleteMock && checkoutModal) {
+        btnCompleteMock.addEventListener('click', () => {
+          alert('Pembayaran Berhasil Dikonfirmasi! Tiket & Barcode akses arena telah dikirim ke nomor WhatsApp Anda.');
+          checkoutModal.classList.add('hidden');
+        });
+      }
+    });
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest py-space-xl"><div class="max-w-7xl mx-auto px-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><img alt="ArenaFutsal Logo" class="h-6 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBSqDnCa_pC-lx3vqXIRFaZm0kQYTwlWByctlMSmWSFCurPxlOGZ0siIn9V6kqz5n37hE_5-oy4BHct49rofOdc543fFGLfsvq33qHEsC5HBfPNOAKg9HZnPbhqLbBFhl2EkyTWpTD_-kl5xm_l3TclXatUcuzr6ObohH2QPatqhUR_uUWNLDNCekhPWiMbHiwhwtyv6o6LTXHMV35-BUGy6zOveWNGZhFGhHXIJV79"/><span class="font-label-lg text-label-lg text-on-surface">ArenaFutsal Indonesia</span></div><p class="font-body-sm text-body-sm text-on-surface-variant text-center md:text-right">© 2024 ArenaFutsal Management. Standar Lapangan Futsal Internasional FIFA.</p></div></footer></body></html>

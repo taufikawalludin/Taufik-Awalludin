@@ -1,0 +1,6 @@
+{
+  "name": "ArenaFutsal Pro",
+  "description": "Platform operasional manajemen lapangan futsal, jadwal reservasi real-time, master tarif dinamis, dan portal booking pelanggan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

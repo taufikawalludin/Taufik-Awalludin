@@ -1,0 +1,350 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 1. Global Safety Net (Default Deny)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // 2. Global Hardened Primitives
+    function incoming() { return request.resource.data; }
+    function existing() { return resource.data; }
+    function isSignedIn() { return request.auth != null; }
+    function isVerified() { return isSignedIn() && request.auth.token.email_verified == true; }
+    function isValidId(id) { return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$'); }
+
+    function isAdmin() {
+      return isVerified() && (
+        request.auth.token.email == 'taufikawall2007@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isValidString(val, minLen, maxLen) {
+      return val is string && val.size() >= minLen && val.size() <= maxLen;
+    }
+
+    // 3. Entity Validation Blueprints
+    function isValidCourt(data) {
+      return data.keys().hasAll([
+          'code', 'name', 'floorCategory', 'floorLabel', 'dimensions',
+          'lightingSpec', 'conditionLabel', 'regularRate', 'peakRate',
+          'weekendSurcharge', 'status', 'rating', 'reviewCount',
+          'facilities', 'imageUrl', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'code', 'name', 'floorCategory', 'floorLabel', 'dimensions',
+          'lightingSpec', 'conditionLabel', 'regularRate', 'peakRate',
+          'weekendSurcharge', 'status', 'maintenanceNote', 'maintenanceEta',
+          'rating', 'reviewCount', 'facilities', 'imageUrl', 'createdAt', 'updatedAt'
+        ])
+        && isValidString(data.code, 2, 20)
+        && data.code.matches('^[a-zA-Z0-9_\\-]+$')
+        && isValidString(data.name, 2, 100)
+        && data.floorCategory in ['vinyl', 'rumput', 'interlock']
+        && isValidString(data.floorLabel, 2, 80)
+        && isValidString(data.dimensions, 3, 30)
+        && isValidString(data.lightingSpec, 2, 40)
+        && isValidString(data.conditionLabel, 2, 40)
+        && data.regularRate is number && data.regularRate >= 0 && data.regularRate <= 10000000
+        && data.peakRate is number && data.peakRate >= 0 && data.peakRate <= 10000000
+        && data.weekendSurcharge is number && data.weekendSurcharge >= 0 && data.weekendSurcharge <= 5000000
+        && data.status in ['active', 'maintenance']
+        && (!('maintenanceNote' in data) || isValidString(data.maintenanceNote, 0, 160))
+        && (!('maintenanceEta' in data) || isValidString(data.maintenanceEta, 0, 80))
+        && data.rating is number && data.rating >= 0 && data.rating <= 5
+        && data.reviewCount is number && data.reviewCount >= 0 && data.reviewCount <= 100000
+        && data.facilities is list && data.facilities.size() <= 10
+        && (data.facilities.size() == 0 || isValidString(data.facilities[0], 1, 60))
+        && isValidString(data.imageUrl, 1, 300)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidPricingRule(data) {
+      return data.keys().hasAll([
+          'name', 'timeRange', 'ruleLabel', 'baselineRate',
+          'statusLabel', 'tierType', 'isActive', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'name', 'timeRange', 'ruleLabel', 'baselineRate',
+          'statusLabel', 'tierType', 'isActive', 'createdAt', 'updatedAt'
+        ])
+        && isValidString(data.name, 2, 80)
+        && isValidString(data.timeRange, 3, 60)
+        && isValidString(data.ruleLabel, 2, 60)
+        && data.baselineRate is number && data.baselineRate >= 0 && data.baselineRate <= 10000000
+        && isValidString(data.statusLabel, 2, 40)
+        && data.tierType in ['happy_hour', 'regular', 'peak', 'weekend']
+        && data.isActive is bool
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidRentalAddon(data) {
+      return data.keys().hasAll([
+          'name', 'subtitle', 'badgeLabel', 'price', 'unitLabel',
+          'footerLabel', 'iconName', 'isAvailable', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'name', 'subtitle', 'badgeLabel', 'price', 'unitLabel',
+          'footerLabel', 'iconName', 'isAvailable', 'createdAt', 'updatedAt'
+        ])
+        && isValidString(data.name, 2, 80)
+        && isValidString(data.subtitle, 2, 100)
+        && isValidString(data.badgeLabel, 2, 40)
+        && data.price is number && data.price >= 0 && data.price <= 5000000
+        && isValidString(data.unitLabel, 2, 30)
+        && isValidString(data.footerLabel, 2, 60)
+        && isValidString(data.iconName, 2, 40)
+        && data.isAvailable is bool
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidBookingSettings(data) {
+      return data.keys().hasAll(['minDpPolicy', 'holdMinutes', 'rescheduleRule', 'updatedAt'])
+        && data.keys().hasOnly(['minDpPolicy', 'holdMinutes', 'rescheduleRule', 'updatedAt'])
+        && data.minDpPolicy in ['dp50', 'full100']
+        && data.holdMinutes is number && data.holdMinutes >= 5 && data.holdMinutes <= 120
+        && isValidString(data.rescheduleRule, 3, 120)
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidBooking(data) {
+      return data.keys().hasAll([
+          'bookingCode', 'courtId', 'courtName', 'date', 'startHour', 'durationHours',
+          'teamName', 'picName', 'picPhone', 'addons', 'totalAmount', 'paidAmount',
+          'paymentType', 'paymentMethod', 'paymentStatus', 'matchStatus', 'recordedBy',
+          'ownerUid', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'bookingCode', 'courtId', 'courtName', 'date', 'startHour', 'durationHours',
+          'teamName', 'picName', 'picPhone', 'addons', 'totalAmount', 'paidAmount',
+          'paymentType', 'paymentMethod', 'paymentStatus', 'matchStatus', 'recordedBy',
+          'ownerUid', 'createdAt', 'updatedAt'
+        ])
+        && isValidString(data.bookingCode, 4, 32)
+        && data.bookingCode.matches('^[a-zA-Z0-9_\\-#]+$')
+        && isValidId(data.courtId)
+        && isValidString(data.courtName, 2, 100)
+        && isValidString(data.date, 10, 10)
+        && data.date.matches('^\\d{4}-\\d{2}-\\d{2}$')
+        && data.startHour is number && data.startHour >= 7 && data.startHour <= 23
+        && data.durationHours is number && data.durationHours >= 1 && data.durationHours <= 6
+        && isValidString(data.teamName, 2, 80)
+        && isValidString(data.picName, 2, 80)
+        && isValidString(data.picPhone, 6, 24)
+        && data.addons is list && data.addons.size() <= 5
+        && (data.addons.size() == 0 || isValidString(data.addons[0], 1, 60))
+        && data.totalAmount is number && data.totalAmount >= 0 && data.totalAmount <= 50000000
+        && data.paidAmount is number && data.paidAmount >= 0 && data.paidAmount <= data.totalAmount
+        && data.paymentType in ['dp', 'full', 'pending']
+        && isValidString(data.paymentMethod, 2, 60)
+        && data.paymentStatus in ['pending_verification', 'dp_verified', 'paid', 'unpaid']
+        && data.matchStatus in ['upcoming', 'playing', 'completed', 'cancelled']
+        && isValidString(data.recordedBy, 2, 60)
+        && isValidId(data.ownerUid)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidAvailabilitySlot(data) {
+      return data.keys().hasAll(['courtId', 'date', 'hour', 'status', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['courtId', 'date', 'hour', 'status', 'bookingId', 'createdAt', 'updatedAt'])
+        && isValidId(data.courtId)
+        && isValidString(data.date, 10, 10)
+        && data.date.matches('^\\d{4}-\\d{2}-\\d{2}$')
+        && data.hour is number && data.hour >= 7 && data.hour <= 23
+        && data.status in ['booked', 'dp', 'playing', 'pending', 'maintenance']
+        && (!('bookingId' in data) || isValidId(data.bookingId))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidAdminUser(data) {
+      return data.keys().hasAll(['email', 'name', 'role', 'createdAt'])
+        && data.keys().hasOnly(['email', 'name', 'role', 'createdAt'])
+        && isValidString(data.email, 5, 160)
+        && isValidString(data.name, 2, 100)
+        && data.role in ['admin', 'operator']
+        && data.createdAt is timestamp;
+    }
+
+    // 4. Collection Match Blocks
+    match /courts/{courtId} {
+      allow get: if isValidId(courtId);
+      allow list: if true;
+      allow create: if isValidId(courtId)
+        && isValidCourt(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && isAdmin();
+      allow update: if isValidId(courtId)
+        && isValidCourt(incoming())
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'name', 'floorCategory', 'floorLabel', 'dimensions',
+          'lightingSpec', 'conditionLabel', 'regularRate', 'peakRate',
+          'weekendSurcharge', 'status', 'maintenanceNote', 'maintenanceEta',
+          'rating', 'reviewCount', 'facilities', 'imageUrl', 'updatedAt'
+        ])
+        && isAdmin();
+      allow delete: if isValidId(courtId) && isAdmin();
+    }
+
+    match /pricingRules/{ruleId} {
+      allow get: if isValidId(ruleId);
+      allow list: if true;
+      allow create: if isValidId(ruleId)
+        && isValidPricingRule(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && isAdmin();
+      allow update: if isValidId(ruleId)
+        && isValidPricingRule(incoming())
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'name', 'timeRange', 'ruleLabel', 'baselineRate',
+          'statusLabel', 'tierType', 'isActive', 'updatedAt'
+        ])
+        && isAdmin();
+      allow delete: if isValidId(ruleId) && isAdmin();
+    }
+
+    match /rentalAddons/{addonId} {
+      allow get: if isValidId(addonId);
+      allow list: if true;
+      allow create: if isValidId(addonId)
+        && isValidRentalAddon(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && isAdmin();
+      allow update: if isValidId(addonId)
+        && isValidRentalAddon(incoming())
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'name', 'subtitle', 'badgeLabel', 'price', 'unitLabel',
+          'footerLabel', 'iconName', 'isAvailable', 'updatedAt'
+        ])
+        && isAdmin();
+      allow delete: if isValidId(addonId) && isAdmin();
+    }
+
+    match /bookingSettings/{settingId} {
+      allow get: if isValidId(settingId);
+      allow list: if true;
+      allow create: if isValidId(settingId)
+        && isValidBookingSettings(incoming())
+        && incoming().updatedAt == request.time
+        && isAdmin();
+      allow update: if isValidId(settingId)
+        && isValidBookingSettings(incoming())
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'minDpPolicy', 'holdMinutes', 'rescheduleRule', 'updatedAt'
+        ])
+        && isAdmin();
+      allow delete: if false;
+    }
+
+    match /bookings/{bookingId} {
+      allow get: if isValidId(bookingId) && (
+        isAdmin() || (isVerified() && existing().ownerUid == request.auth.uid)
+      );
+      allow list: if isAdmin() || (
+        isVerified() && resource.data.ownerUid == request.auth.uid
+      );
+      allow create: if isVerified()
+        && isValidId(bookingId)
+        && isValidBooking(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && (isAdmin() || (
+          incoming().ownerUid == request.auth.uid
+          && incoming().matchStatus == 'upcoming'
+          && incoming().paymentStatus == 'pending_verification'
+        ))
+        && exists(/databases/$(database)/documents/courts/$(incoming().courtId));
+
+      allow update: if isVerified()
+        && isValidId(bookingId)
+        && isValidBooking(incoming())
+        && incoming().createdAt == existing().createdAt
+        && incoming().ownerUid == existing().ownerUid
+        && incoming().bookingCode == existing().bookingCode
+        && incoming().updatedAt == request.time
+        && (
+          (isAdmin() && incoming().diff(existing()).affectedKeys().hasOnly([
+            'courtId', 'courtName', 'date', 'startHour', 'durationHours',
+            'teamName', 'picName', 'picPhone', 'addons', 'totalAmount', 'paidAmount',
+            'paymentType', 'paymentMethod', 'paymentStatus', 'matchStatus',
+            'recordedBy', 'updatedAt'
+          ])) ||
+          (
+            existing().ownerUid == request.auth.uid
+            && !(existing().matchStatus in ['completed', 'cancelled'])
+            && incoming().matchStatus == 'cancelled'
+            && incoming().diff(existing()).affectedKeys().hasOnly(['matchStatus', 'updatedAt'])
+          )
+        );
+
+      allow delete: if isValidId(bookingId) && isAdmin();
+    }
+
+    match /availabilitySlots/{slotId} {
+      allow get: if isValidId(slotId);
+      allow list: if true;
+      allow create: if isVerified()
+        && isValidId(slotId)
+        && isValidAvailabilitySlot(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && exists(/databases/$(database)/documents/courts/$(incoming().courtId))
+        && (
+          isAdmin() ||
+          (
+            'bookingId' in incoming()
+            && existsAfter(/databases/$(database)/documents/bookings/$(incoming().bookingId))
+            && getAfter(/databases/$(database)/documents/bookings/$(incoming().bookingId)).data.ownerUid == request.auth.uid
+          )
+        );
+      allow update: if isVerified()
+        && isValidId(slotId)
+        && isValidAvailabilitySlot(incoming())
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'status', 'bookingId', 'updatedAt'
+        ])
+        && isAdmin();
+      allow delete: if isVerified()
+        && isValidId(slotId)
+        && (
+          isAdmin() ||
+          (
+            'bookingId' in existing()
+            && get(/databases/$(database)/documents/bookings/$(existing().bookingId)).data.ownerUid == request.auth.uid
+          )
+        );
+    }
+
+    match /admins/{uid} {
+      allow get: if isValidId(uid) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(uid)
+        && isValidAdminUser(incoming())
+        && incoming().createdAt == request.time
+        && isAdmin();
+      allow update: if isValidId(uid)
+        && isValidAdminUser(incoming())
+        && incoming().createdAt == existing().createdAt
+        && incoming().diff(existing()).affectedKeys().hasOnly(['name', 'role'])
+        && isAdmin();
+      allow delete: if isValidId(uid) && isAdmin() && uid != request.auth.uid;
+    }
+  }
+}
